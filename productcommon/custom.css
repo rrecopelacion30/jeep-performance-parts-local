@@ -1,0 +1,6439 @@
+/* fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face {
+    font-family:'iconmoon';
+    src:url('https://cdn.revolutionparts.io/00d43a1703c9241dcca9da0d452449dc/design/fonts/icomoon.woff') format('woff');
+}
+
+/* global */
+:root {
+	--primaryColor: #003300;
+    --secondaryColor: #D4C7A3;
+    --themeFont: "Roboto Condensed", sans-serif;
+}
+
+body, html {
+	font-family: var(--themeFont) !important;
+    font-size: 1rem;
+    color: #000;
+    font-weight: 400;
+}
+
+form, h1, h2, h3, h4, h5, input, label, select, strong, input::placeholder, input, button {
+	font-family: var(--themeFont) !important;
+}
+
+.d-none {
+	display: none !important;
+}
+
+.page-content {
+	position: relative;
+}
+
+.page-subheader-module .page-bread-crumbs {
+	display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 0;
+}
+
+.page-subheader-module .page-bread-crumbs a {
+	color: var(--primaryColor);
+    font-weight: 400;
+}
+
+.page-subheader-component .left-content {
+	padding-bottom: 0;
+}
+
+/* themeTopNavigationSection */
+.themeTopNavigationSection {
+	padding: 0 15px;
+}
+
+.themeTopNavigationSection .links-list-module .links-list {
+	display: flex;
+    align-items: center;
+    list-style: none;
+    margin-bottom: 0;
+    gap: 40px;
+}
+
+@media screen and (max-width: 767px) {
+    .themeTopNavigationSection {
+    	position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 99;
+    }
+    .themeTopNavigationSection .links-list-module .links-list {
+    	justify-content: center;
+        gap: 20px;
+    }
+}
+
+.themeTopNavigationSection .links-list-module .links-list li {
+	position: relative;
+}
+
+.themeTopNavigationSection .links-list-module .links-list li:last-child::before {
+	display: none;
+}
+
+.themeTopNavigationSection .links-list-module .links-list li::before {
+	content: "";
+    position: absolute;
+    right: -22px;
+    top: 5px;
+    width: 1px;
+    height: 15px;
+    background-color: #fff;
+}
+
+@media screen and (max-width: 767px) {
+    .themeTopNavigationSection .links-list-module .links-list li::before {
+    	right: -11px;
+        height: 10px;
+        top: 8px;
+    }
+}
+
+.themeTopNavigationSection .links-list-module .links-list a {
+	color: #fff;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 767px) {
+    .themeTopNavigationSection .links-list-module .links-list a {
+    	font-size: 12px;
+    }
+}
+
+/* header */
+#page-home header.container-header {
+	position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 999;
+}
+
+@media screen and (max-width: 767px) {
+    #page-home header.container-header {
+    	position: static;
+    }
+}
+#page-home #mainHeader {
+	background-color: transparent;
+}
+#page-home .themeNewMegaNavSection {
+    background-color: transparent;
+}
+#page-home #topHeader .page-builder-layout-module .search-bar-module fieldset .main-search-wrapper input {
+	background-color: transparent;
+    border: 1px solid var(--secondaryColor);
+    color: #fff;
+}
+#page-home #topHeader .page-builder-layout-module .search-bar-module fieldset .main-search-wrapper input::placeholder {
+    color: #fff;
+    opacity: 0.8;
+}
+#page-home #topHeader .page-builder-layout-module .search-bar-module fieldset .button-start-search {
+	color: var(--secondaryColor);
+}
+
+#mainHeader {
+    padding: 15px;
+    background-color: #1C1C1C;
+}
+#mainHeader .page-builder-layout-column-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+/* Top Header */
+#topHeader .page-builder-layout-module .store-logo-module .image-logo {
+	width: 100%;
+    margin: 0;
+    height: auto;
+    max-height: unset;
+}
+#topHeader .groupNav {
+	display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
+#topHeader .page-builder-layout-module .car-selected-module .garage-component {
+    height: unset;
+}
+#topHeader .page-builder-layout-module .car-selected-module .garage-component .garage-icon {
+    display: none;
+}
+#topHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a {
+    background-color: var(--secondaryColor);
+    color: #000;
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 13px 40px;
+    text-decoration: none;
+    line-height: normal;
+    margin: 0;
+}
+#topHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a:hover {
+    color: #fff;
+}
+#topHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a > i {
+    rotate: 270deg;
+}
+
+#topHeader .page-builder-layout-module .search-bar-module fieldset {
+    margin-top: 3px;
+    width: 502px;
+}
+#topHeader .page-builder-layout-module .search-bar-module fieldset .main-search-wrapper input {
+    border: none;
+    border-radius: 0;
+    font-size: 14px;
+    outline: none;
+    padding: 11px 20px 12px 50px;
+    height: unset;
+}
+#topHeader .page-builder-layout-module .search-bar-module fieldset .button-start-search {
+    right: unset;
+    left: 0;
+    outline: none;
+    background-color: transparent;
+    color: #1C1C1C;
+}
+#topHeader .page-builder-layout-module .search-bar-module fieldset .button-start-search:hover {
+    color: var(--secondaryColor);
+}
+
+#topHeader .page-builder-layout-module .links-list-module ul {
+	display: flex;
+    align-items: center;
+    gap: 34px;
+}
+#topHeader .page-builder-layout-module .links-list-module ul > li {
+    margin-left: 0;
+}
+#topHeader .page-builder-layout-module .links-list-module ul > li > a {
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+}
+#topHeader .page-builder-layout-module .links-list-module ul > li > a:hover {
+    color: var(--secondaryColor);
+}
+#topHeader .page-builder-layout-module .links-list-module ul > li > a > i {
+    margin-right: 3px;
+}
+
+#topHeader .page-builder-layout-module .cart-button-module .cart-component {
+	min-width: unset;
+}
+#topHeader .page-builder-layout-module .cart-button-module .cart-component .cart-button {
+    background-color: var(--secondaryColor);
+    outline: none;
+    padding: 12px 30px;
+    font-size: 12px;
+    color: #1C1C1C;
+}
+@media (min-width: 1400px) and (max-width: 1919.98px) {
+    #topHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(1) {
+        width: calc(260px + (377 - 260) * ((100vw - 1399px) / (1920 - 1399)));
+    }
+    #topHeader .page-builder-layout-module .search-bar-module fieldset {
+    	width: calc(360px + (502 - 360) * ((100vw - 1399px) / (1920 - 1399)));	
+    }
+}
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    #topHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(1) {
+    	width: 240px;
+    }
+    #topHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a {
+    	padding: 13px 20px;
+    }
+    #topHeader .page-builder-layout-module .search-bar-module fieldset {
+    	width: calc(270px + (360 - 270) * ((100vw - 1200px) / (1399 - 1200)));
+    }
+    #topHeader .page-builder-layout-module .links-list-module ul {
+    	gap: 22px;
+    }
+    #topHeader .page-builder-layout-module .cart-button-module .cart-component .cart-button {
+    	padding: 12px 18px;
+    }
+}
+@media (max-width: 1199.98px) {
+    #mainHeader {
+    	padding: 5px 15px;
+    }
+    #topHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(1) {
+    	width: 100%;
+        text-align: center;
+        margin-bottom: 10px
+    }
+    #topHeader .page-builder-layout-module .store-logo-module .image-logo {
+    	max-width: 377px;
+    	margin: 0 auto;
+    }
+    #topHeader .page-builder-layout-module .search-bar-module fieldset {
+    	width: 325px;
+    }
+    #topHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a {
+    	padding: 13px 20px;
+    }
+    #topHeader .page-builder-layout-module .links-list-module ul {
+    	gap: 22px;
+    }
+    #topHeader .page-builder-layout-module .cart-button-module .cart-component .cart-button {
+    	padding: 12px 18px;
+    }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+    #topHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(1) {
+    	width: 240px;
+        order: 1;
+    }
+    #topHeader .page-builder-layout-column-wrap > .groupNav {
+    	order: 3;
+    }
+    #topHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(3) {
+    	order: 2;
+    }
+    #topHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(4) {
+    	order: 4;
+    }
+    #topHeader .page-builder-layout-module .search-bar-module fieldset {
+    	width: 460px;
+    }
+}
+
+/* Bottom Header */
+#bottomHeader {
+    background-color: var(--primaryColor);
+}
+
+/* Mobile Top Header */
+#mobileHeader {
+    background-color: #1C1C1C;
+}
+#mobileHeader .container-wrap {
+	padding: 0;
+}
+#mobileTopHeader {
+	padding: 15px;
+}
+#mobileTopHeader .page-builder-layout-module .store-logo-module .image-logo {
+	width: 194px;
+    width: calc(194px + (377 - 194) * ((100vw - 320px) / (767 - 320)));
+    margin: 0;
+    height: auto;
+    max-height: unset;
+}
+#mobileTopHeader .page-builder-layout-column-wrap {
+	display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+}
+#mobileTopHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(1) {
+	margin-right: auto;
+}
+#mobileTopHeader .cart-button-module .cart-component {
+	min-width: auto;
+}
+#mobileTopHeader .cart-button-module .cart-button {
+	padding: 0;
+    background-color: transparent;
+}
+#mobileTopHeader .cart-button-module .cart-button .cart-icon {
+	margin: 0;
+}
+#mobileTopHeader .cart-button-module .cart-button .cart-icon .fa {
+	font-size: 22px;
+}
+#mobileTopHeader .cart-button-module .cart-button .cart-text {
+	display: none;
+}
+#mobileTopHeader .desk_hamburger_menu_wrapper {
+	
+}
+#mobileTopHeader .desk_hamburger_menu_wrapper svg {
+    vertical-align: middle;
+}
+
+/* Mobile Bottom Header */
+#mobileBottomHeader {
+    padding: 10px 15px;
+	background-color: var(--primaryColor);
+    margin-top: 0;
+}
+#mobileBottomHeader .page-builder-layout-column-wrap {
+	display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 8px;
+}
+#mobileBottomHeader .page-builder-layout-column-wrap > .page-builder-layout-module:nth-child(2) {
+	flex: 1;
+}
+#mobileBottomHeader .page-builder-layout-module .car-selected-module .garage-component {
+    height: unset;
+}
+#mobileBottomHeader .page-builder-layout-module .car-selected-module .garage-component .garage-icon {
+    display: none;
+}
+#mobileBottomHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a {
+    background-color: var(--secondaryColor);
+    color: #000;
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 13px 25px;
+    text-decoration: none;
+    line-height: normal;
+    margin: 0;
+}
+#mobileBottomHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a:hover {
+    color: #fff;
+}
+#mobileBottomHeader .page-builder-layout-module .car-selected-module .garage-component .garage-text-wrap > a > i {
+    rotate: 270deg;
+}
+
+#mobileBottomHeader .page-builder-layout-module .search-bar-module fieldset .main-search-wrapper input {
+    border: none;
+    border-radius: 0;
+    font-size: 14px;
+    outline: none;
+    padding: 11px 20px 12px 50px;
+    height: unset;
+}
+#mobileBottomHeader .page-builder-layout-module .search-bar-module fieldset .button-start-search {
+    right: unset;
+    left: 0;
+    outline: none;
+    background-color: transparent;
+    color: #1C1C1C;
+}
+#mobileBottomHeader .page-builder-layout-module .search-bar-module fieldset .button-start-search:hover {
+    color: var(--secondaryColor);
+}
+
+.themeNewMegaNavSection {
+	position: relative;
+    background: var(--primaryColor);
+    z-index: 20;
+}
+.themeNewMegaNavSection .container-wrap {
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+}
+.themeNewMegaNavSection .themeNewMegaNavList {
+	margin-bottom: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+.themeNewMegaNavList .themeNewMegaNavItem {
+	padding: 0;
+}
+.themeNewMegaNavList .themeNewMegaNavItem .themeNewMegaNavLink {
+	position: relative;
+    padding: 10px 10px;
+    display: inline-block;
+}
+.themeNewMegaNavSection .themeNewMegaNavList .themeNewMegaNavItem:nth-child(4) {
+	width: 110px;
+}
+.themeNewMegaNavSection .themeNewMegaNavList .themeNewMegaNavItem:nth-child(5) {
+	width: 85px;
+}
+.themeNewMegaNavSection .themeNewMegaNavList .themeNewMegaNavItem .themeNewMegaNavLink {
+	font-family: var(--themeFont);
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: all .2s ease;
+    color: #fff;
+    padding: 15px 15px;
+    cursor: pointer;
+}
+.themeNewMegaNavBox {
+	position: absolute;
+    top: 40px;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 0 0 .25rem .25rem;
+    transition: all .2s ease;
+    box-shadow: 0 2px 4px 0 rgb(0 0 0 / 20%);
+    z-index: 10;
+    display: none;
+}
+.themeNewMegaNavItemHasChild.active .themeNewMegaNavBox {
+	display: block;
+}
+.themeNewMegaNavBoxContainer {
+	max-width: 1250px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.themeNewMegaNavCard {
+	display: flex;
+}
+.themeNewMegaNavCardTitle {
+	flex: 0 0 200px;
+}
+.themeNewMegaNavCardTitle h3 {
+	color: #0068b3;
+    font-weight: 400;
+    font-size: 1.25rem;
+    white-space: nowrap;
+    margin-bottom: 0;
+}
+.themeNewMegaNavCardTitle img {
+	width: 100px;
+}
+.themeNewMegaNavCardBody {
+	flex: 1;
+}
+.themeNewMegaNavCardList {
+	list-style: none;
+    margin-bottom: 0;
+    display: flex;
+}
+.themeNewMegaNavCardList02 {
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    flex-direction: column;
+    height: 190px;
+}
+.themeNewMegaNavCardListItem {
+	flex: 1;
+}
+.themeNewMegaNavCardList02 .themeNewMegaNavCardListItem {
+	flex: none;
+}
+.themeNewMegaNavCardListItem ul {
+	list-style: none;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.themeNewMegaNavCardListItem li h4 {
+    font-size: 1.1rem;
+    color: black;
+    margin-bottom: 8px;
+}
+.themeNewMegaNavCardListItem li h4 a {
+	font-size: 1.1rem;
+    color: black;
+    margin: 0;
+    font-weight: 400;
+}
+.themeNewMegaNavCardListItem li a,
+.themeNewMegaNavCardList02 .themeNewMegaNavCardListItem a {
+    color: #595959;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+.left_panel_wrapper .mobile-nav {
+	list-style: none;
+    padding-top: 76px;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-bottom: 0;
+}
+.left_panel_wrapper .mobile-nav h3 {
+	padding: 10px 10px;
+}
+.left_panel_wrapper .mobile-nav .mobile-nav-item > a {
+    padding: 15px 24px;
+    color: #000;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-family: var(--themeFont);
+    position: relative;
+}
+.left_panel_wrapper .mobile-nav .mobile-nav-item.navItemBox {
+	margin-bottom: 12px;
+}
+.left_panel_wrapper .mobile-nav .mobile-nav-item.navItemBox > a {
+	background-color: var(--primaryColor);
+    color: #fff;
+}
+.left_panel_wrapper .mobile-nav .mobile-nav-item.navItemBox > a::after {
+    font-family: 'FontAwesome';
+	content: "\f105";
+    font-size: 20px;
+    position: absolute;
+    right: 25px;
+    top: 13px;
+}
+.left_panel_wrapper .mobile-nav .mobile-nav-item.navItemBox.signUp > a {
+	background-color: #F2F2F2;
+    color: var(--primaryColor);
+}
+
+.left_panel_wrapper .mobile-nav a:hover,
+.left_panel_wrapper .mobile-nav a:focus {
+	text-decoration: none;
+}
+.left_panel_wrapper .mobile-nav .mobile-nav-item .mobile-mega-menu {
+	display: none;
+}
+.left_panel_wrapper .mobile-dropdown-toggle,
+.mobile-dropdown-toggle-child {
+	justify-content: space-between;
+}
+
+.left_panel_wrapper .mobile-dropdown-toggle-child {
+	padding: 15px 48px !important;
+}
+
+.menu-wrap li a {
+	padding: 10px 30px !important;
+}
+
+.left_panel_wrapper .mobile-dropdown-toggle .fa,
+.left_panel_wrapper .mobile-dropdown-toggle-child .fa {
+	transition: all .3s ease-in-out;
+}
+
+.mobile-dropdown-toggle.active .fa,
+.mobile-dropdown-toggle-child.active .fa {
+	transform: rotate(180deg);
+}
+
+.left_panel_wrapper .mobile-nav-item.has-child {
+    border-bottom: 1px solid #6E6E6E;
+}
+
+.left_panel_wrapper .mobile-nav-item.has-child .fa-chevron-down {
+	position: absolute;
+    right: 25px;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+#mobile-menu {
+	margin-top: 0 !important;
+}
+
+.mobile-mega-wrap, .menu-wrap {
+	list-style: none;
+}
+
+.mobile-mega-wrap .mobile-nav-item {
+    
+}
+
+.mobile-nav-item .fa {
+	color: var(--themeColor);
+}
+
+
+.left_panel::-webkit-scrollbar {
+    width: 0px;
+}
+ 
+.left_panel::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0);
+}
+ 
+.left_panel::-webkit-scrollbar-thumb {
+  background-color: var(--themeColor);
+  outline: 1px solid slategrey;
+}
+
+.left_panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 320px;
+    background-color: #fff;
+    height: 100%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    z-index: 9999;
+    transform: translateX(1000px);
+    transition: all .3s ease-in-out;
+}
+
+@media screen and (max-width: 767px) {
+    .left_panel {
+    	width: 85%;
+    }
+}
+@media (max-width: 575.98px) {
+	.left_panel {
+    	width: 100%;
+    }
+}
+
+.left_panel_close {
+    cursor: pointer;
+	width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 19px;
+    right: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left_panel_close svg {
+	fill: var(--themeColor);
+}
+
+.left_panel_child_header {
+	display: none;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+.left_panel_child_title {
+	margin-bottom: 0;
+    font-weight: 600;
+    font-size: 14px;
+    margin-right: 40px;
+}
+
+.left_panel_child_link {
+    display: inline-block;
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 0;
+    color: #000;
+    font-weight: 400;
+}
+
+.left_panel_child_link:hover, .left_panel_child_link:focus {
+	color: var(--themeColor);
+    text-decoration: none;
+}
+
+.left_panel_child_back_button {
+	font-size: 14px;
+    color: #000;
+}
+
+.left_panel_child_list {
+	list-style: none;
+    margin-bottom: 0;
+}
+
+.left_panel_child_back_button:hover {
+	text-decoration: none;
+    color: #E61464;
+}
+
+.left_panel_list {
+	margin-bottom: 0;
+    list-style: none;
+}
+
+.left_panel_item {
+	margin-bottom: 15px;
+}
+
+.left_panel_item:last-child {
+	margin-bottom: 0;
+}
+
+.openChild .left_panel_item {
+	margin-bottom: 0;
+}
+
+.left_panel_link {
+	display: inline-block;
+    width: 100%;
+    position: relative;
+    font-size: 14px;
+    color: #000;
+    font-weight: 400;
+}
+
+@media screen and (max-width: 767px) {
+    .left_panel_link {
+    	font-size: 14px;
+    }
+}
+
+.left_panel_link:hover, .left_panel_link:focus {
+	text-decoration: none;
+    color: var(--themeColor);
+}
+
+.left_panel_content_wrapper  h3 {
+	font-weight: 600;
+}
+
+.left_panel_child_wrapper {
+	display: none;
+}
+
+.left_panel_close svg path {
+	fill: var(--darkBlue);
+}
+
+.openChild .left_panel_content_wrapper h3, .openChild .left_panel_link {
+	display: none;
+}
+
+.left_panel_content_wrapper h3 {
+	margin-bottom: 20px;
+}
+
+.openChild .left_panel_header .links-list-module {
+	display: none;
+}
+
+.openChildActive .left_panel_child_wrapper {
+	display: block;
+    animation: show-from-right .6s ease;
+}
+
+.openChild .left_panel_header_list {
+	display: none !important;
+}
+
+.openChild .left_panel_child_header {
+	display: flex;
+    animation: show-from-right .6s ease;
+}
+
+.left_panel_header_list .left_panel_header_item:nth-child(4) {
+    margin-top: 10px;
+	padding: 15px 0px;
+    border-top: 1px solid #ccc;
+    border-bottom: 2px solid var(--darkBlue);
+}
+
+@keyframes show-from-left {
+	0%, 50% {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes show-from-right {
+	0%, 50% {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.left-panel-show .left_panel .left_panel_header {
+	animation: show-from-rightt .6s ease;
+}
+
+.left-panel-show .left_panel .left_panel_content {
+	animation: show-from-right .7s ease;
+    margin-bottom: 30px;
+}
+
+.left-panel-show .left_panel .left_panel_footer {
+	animation: show-from-right .8s ease;
+}
+
+.left_panel_overlay {
+	position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0,0,0,0.6);
+    display: none;
+    z-index: 999;
+}
+
+body.left-panel-show {
+	overflow: hidden;
+}
+
+.left-panel-show .left_panel {
+	transform: translateX(0);
+}
+
+.left-panel-show .left_panel_overlay {
+	display: block;
+}
+
+.left_panel .container-wrap {
+	padding: 0px !important;
+    height: 100%;
+}
+
+.left_panel_header .left_panel_header_list, .left_panel_content .links-list, .left_panel_footer .links-list {
+	display: inline-block;
+    width: 100%;
+}
+
+.left_panel_header .left_panel_header_list, .left_panel_content .links-list {
+	margin-bottom: 20px;
+    list-style: none;
+}
+
+.left_panel_content .left_panel_header_list {
+	padding-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.left_panel_header .left_panel_header_list li:nth-child(4) a {
+	background: var(--themeColor);
+    color: #fff;
+    text-align: center;
+    border-radius: 25px;
+    width: 170px;
+}
+
+.left_panel_header .left_panel_header_list li:nth-child(4) a:hover {
+	background: var(--themeColor);
+    opacity: 1;
+    color: #fff !important;
+}
+
+.left_panel_header .left_panel_header_list a, .left_panel_content .links-list a, .left_panel_footer .links-list a {
+    display: inline-block;
+	width: 100%;
+    padding: 10px 0px;
+    font-size: 14px;
+    color: #000;
+    font-weight: 400;
+    
+}
+
+@media screen and (max-width: 767px) {
+	.left_panel_header .left_panel_header_list a, .left_panel_content .links-list a, .left_panel_footer .links-list a {
+    	font-size: 16px;
+    }
+}
+
+.left_panel_header .left_panel_header_list a:hover, .left_panel_content .links-list a:hover, .left_panel_footer .links-list a:hover,
+.left_panel_header .left_panel_header_list a:focus, .left_panel_content .links-list a:focus, .left_panel_footer .links-list a:focus {
+	text-decoration: none;
+    color: var(--themeColor);
+    opacity: 1;
+}
+
+.left_panel_content .heading {
+	padding: 10px 10px;
+}
+
+
+/* footer */
+#footerTopFormNavigation {
+	background-color: #6E6E6E;
+}
+#footerTopFormNavigation .container-wrap {
+	padding: 49px 15px;
+}
+#footerTopFormNavigation .page-builder-layout-column-wrap {
+	display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;    
+    column-gap: 50px;
+    row-gap: 25px;
+}
+#footerTopFormNavigation .page-builder-layout-module {
+	margin-top: 0;
+}
+#footerTopFormNavigation .page-builder-layout-module:last-of-type {
+	flex: 1;
+}
+#footerTopFormNavigation .page-builder-layout-module .custom-html-module figure {
+	margin-bottom: 0;
+}
+#footerTopFormNavigation .page-builder-layout-module .links-list-module ul.links-list {
+	display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+#footerTopFormNavigation .page-builder-layout-module .links-list-module ul.links-list > li > a {
+    font-family: var(--themeFont);
+	color: #fff;
+    text-decoration: none;
+}
+#footerTopFormNavigation .page-builder-layout-module .links-list-module ul.links-list > li > a:hover {
+	color: var(--secondaryColor);
+}
+#footerTopFormNavigation .page-builder-layout-module .search-bar-module fieldset .main-search-wrapper input {
+	border: none;
+    border-radius: 0;
+    font-size: 14px;
+    outline: none;
+    padding: 11px 20px 12px 20px;
+    height: unset;
+}
+#footerTopFormNavigation .page-builder-layout-module .search-bar-module fieldset .button-start-search {
+	max-width: 108px;
+    width: 100%;
+    outline: none;
+    color: #000;
+    background-color: var(--secondaryColor);
+    font-size: 16px;
+    font-weight: 500;
+    font-family: var(--themeFont);
+}
+#footerTopFormNavigation .page-builder-layout-module .search-bar-module fieldset .button-start-search::before {
+	content: "Search";
+    text-transform: uppercase;
+}
+#footerTopFormNavigation .page-builder-layout-module .search-bar-module fieldset .button-start-search > i {
+	display: none;
+}
+#footerTopFormNavigation .page-builder-layout-module .search-bar-module .search-bar-component {
+	min-width: 350px;
+}
+@media (max-width: 767.98px) {
+    #footerTopFormNavigation .page-builder-layout-column-wrap {
+    	justify-content: center;
+    }
+}
+
+/* Top Footer */
+.container-footer {
+	background-color: #1C1C1C;
+}
+
+.container-footer .powered-by-rp-module {
+	display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-footer .powered-by-rp-module a {
+	color: #fff;
+    font-size: 12px;
+}
+
+#mainFooter {
+    background-color: #1C1C1C;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+#mainFooter .container-wrap {
+	padding: 0;
+}
+#topFooter {
+	padding-top: 75px;
+    padding-bottom: 35px;
+}
+#topFooter .linksGroup {
+	display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#topFooter .linksGroup .page-builder-layout-module {
+	margin-top: 0;
+    width: 19%;
+}
+#topFooter .footerLinks {
+	margin-bottom: 46px;
+}
+#topFooter .footerLinks > h3 {
+    color: #fff;
+	font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+#topFooter .footerLinks > ul {
+	list-style: none;
+}
+#topFooter .footerLinks > ul > li {
+	margin-bottom: 14px;
+}
+#topFooter .footerLinks > ul > li > a {
+    color: #fff;
+	font-size: 14px;
+    line-height: 20px;
+}
+#topFooter .footerLinks > ul > li > a:hover {
+	color: var(--secondaryColor);
+}
+#topFooter .footerLinks > ul.footerLinksSocials {
+	display: inline-flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+}
+#topFooter .footerLinks > ul.footerLinksSocials > li {
+	margin-bottom: 0;
+}
+@media (max-width: 767.98px) {
+    #topFooter .linksGroup {
+    	justify-content: flex-start;
+    }
+    #topFooter .linksGroup .page-builder-layout-module {
+   		width: 100%;
+    	max-width: 240px;
+    }
+}
+/* Bottom Footer */
+#bottomFooter {
+    padding-top: 10px;
+    padding-bottom: 30px;
+	margin-top: 0;
+    border-top: 2px solid #6E6E6E;
+}
+#bottomFooter .contextGroup {
+	display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#bottomFooter .contextGroup .page-builder-layout-module {
+	margin-top: 0;
+    width: 48%;
+}
+#bottomFooter .footerContext .contextImage {
+	display: flex;
+    column-gap: 40px;
+    margin-bottom: 25px;
+}
+#bottomFooter .footerContext .context > p {
+    color: #fff;
+	font-size: 12px;
+}
+#bottomFooter .links-list-module ul.links-list {
+	display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#bottomFooter .links-list-module ul.links-list > li {
+	margin: 0;
+}
+#bottomFooter .links-list-module ul.links-list > li > a {
+    color: #fff;
+	font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+#bottomFooter .links-list-module ul.links-list > li > a:hover {
+	color: var(--secondaryColor);
+}
+@media (max-width: 991.98px) {
+    #bottomFooter .contextGroup {
+    	flex-direction: column-reverse;
+    }
+    #bottomFooter .contextGroup .page-builder-layout-module {
+    	width: 100%;
+    }
+    #bottomFooter .links-list-module ul.links-list {
+    	padding-bottom: 20px;
+    }
+}
+@media (max-width: 575.98px) {
+    #bottomFooter .links-list-module ul.links-list {
+    	justify-content: flex-start;
+        column-gap: 25px;
+        row-gap: 10px;
+    }
+}
+
+/* HP Banner Slide */
+.themeNewBannerSlider {
+	list-style: none;
+    margin-bottom: 40px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.themeNewBannerSlider .owl-nav {
+	height: 0;
+}
+
+.themeNewBanner .container-wrap {
+	padding-bottom: 0 !important;
+    padding-top: 60px !important;
+}
+
+.themeNewBanner h1 {
+	text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 767px) {
+    .themeNewBanner h1 {
+    	font-size: 22px;
+    }
+}
+
+.themeNewBannerSliderItem a {
+	color: #fff;
+}
+
+.themeNewBannerSliderItem a:hover,
+.themeNewBannerSliderItem a:focus {
+	color: #fff;
+}
+
+.themeNewBAnnerSliderContent h4 {
+	font-size: 14px;
+	text-transform: uppercase;
+    color: #fff;
+}
+
+.themeNewBannerSliderButton {
+    margin-bottom: 0;
+    display: inline-block;
+    background-color: var(--secondaryColor);
+    color: #000;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 30px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+.themeNewBannerSliderText {
+	font-size: 12px;
+    color: #fff;
+    line-height: 14px;
+}
+
+.themeNewBannerSliderItem {
+	position: relative;
+    border: 2px solid #a09f9c;
+}
+
+.themeNewBAnnerSliderContent {
+	position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    max-width: 1250px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+}
+
+.themeNewBannerSliderContentBox {
+	max-width: 517px;
+    width: 100%;
+    background-color: rgba(0,0,0,0.5);
+    padding: 10px 10px;
+    border-radius: 6px;
+}
+
+.themeNewBannerSlider .theme_arrow {
+	display: inline-block;
+    width: 25px;
+    height: 40px;
+    background-color: var(--primaryColor);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+}
+
+.themeNewBannerSlider .owl-nav button {
+	color: #fff !important;
+    outline: none;
+}
+
+.themeNewBannerSliderImg img {
+    object-fit: cover;
+}
+
+.themeNewBannerSlider .theme_arrow.theme_arrow_left {
+    left: 0;
+}
+
+.themeNewBannerSlider .theme_arrow.theme_arrow_left::before {
+    content: '\e905';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeNewBannerSlider .theme_arrow.theme_arrow_right {
+    right: 0;
+}
+
+.themeNewBannerSlider .theme_arrow.theme_arrow_right::before {
+    content: '\e906';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeNewBannerSliderSmallText {
+	line-height: normal;
+    font-size: 10px;
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+.themeNewBannerSlider .themeBannerTermWrap {
+    display: inline-block;
+    padding: 5px 0px;
+}
+
+.themeNewBannerSlider .themeBannerTermWrap a {
+	color: #fff;
+}
+
+.themeNewBannerSlider .themeBannerTermWrap a:hover,
+.themeNewBannerSlider .themeBannerTermWrap a:focus {
+	color: #fff;
+}
+
+.themeNewBannerSlider .themeBannerTermWrap.openDisclaimer .themeBannerTermBox {
+	display: block;
+}
+
+.themeNewBannerSlider .themeBannerTermBox {
+    display: none;
+	position: absolute;
+    background-color: #fff;
+    color: #000;
+    width: 350px;
+    padding: 10px 10px;
+    font-size: 9px;
+    z-index: 99;
+    top: 50px;
+    left: 13px;
+    height: 80px;
+    overflow: auto;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+@media screen and (max-width: 767px) {
+    .themeNewBannerSlider .themeBannerTermBox {
+        left: 0;
+        right: 0;
+        transform: translateX(0);
+        width: 100%;
+    }
+}
+
+/* HP Category List */
+.themeCategorySection {
+	padding: 30px 0;
+}
+
+.themeCategoryWrapper {
+	display: flex;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid #ededed;
+    margin-bottom: 30px;
+}
+
+.themeCategoryList {
+	flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 0;
+    list-style: none;
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+}
+
+.themeCategoryList .theme_arrow {
+	display: inline-block;
+    width: 38px;
+    height: 38px;
+    border-radius: 3px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.themeCategoryList .owl-nav button {
+	color: #fff !important;
+}
+
+.themeCategoryList .theme_arrow.theme_arrow_left {
+    left: 0;
+}
+
+.themeCategoryList .theme_arrow.theme_arrow_left::before {
+    content: '\e905';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: var(--primaryColor);
+}
+
+.themeCategoryList .theme_arrow.theme_arrow_right {
+	right: 0;
+}
+
+.themeCategoryList .theme_arrow.theme_arrow_right::before {
+    content: '\e906';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: var(--primaryColor);
+}
+
+.themeCategoryList .owl-nav {
+	height: 0;
+}
+
+.themeCategoryList a {
+	color: var(--primaryColor);
+    padding: 15px 0;
+    position: relative;
+    display: inline-block;
+}
+
+.themeCategoryList .themeCategoryListItem.active a {
+	-webkit-text-stroke: 0.7px;
+}
+
+.themeCategoryList a:hover,
+.themeCategoryList a:focus {
+	text-decoration: none;
+    -webkit-text-stroke: 0.7px;
+    color: var(--primaryColor) !important;
+}
+
+.themeCategoryList li.active a::before,
+.themeCategoryList .themeCategoryListItem.active a::before {
+	content: "";
+	position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    height: 2px;
+    width: 100%;
+    background-color: var(--primaryColor);
+}
+
+.themeCategoryList a::before {
+    content: "";
+	position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    height: 2px;
+    width: 0;
+    background-color: var(--primaryColor);
+    transition: all .3s ease-in-out;
+    
+}
+
+.themeCategoryList a:hover::before {
+	width: 100%;
+}
+
+.themeCatListContent {
+	margin-bottom: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+@media screen and (max-width: 767px) {
+    .themeCatListContent {
+    	grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .themeCatListContent {
+    	grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+.themeCatListContent p {
+	margin-bottom: 0 !important;
+    text-align: center;
+}
+
+.themeCatListContent a {
+	color: #101820;
+}
+
+.themeCatListContent a:hover .themeCatListImg img {
+	transform: scale(1.1);
+}
+
+.themeCatListImg {
+	text-align: center;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.themeCatListImg img {
+	width: 100%;
+    height: 150px;
+    object-fit: cover;
+    transition: all .3s ease-in-out;
+}
+
+/* HP Featured Products */
+.themeFeaturedNew {
+	padding: 50px 0;
+}
+
+.themeFeaturedNew .container-wrap {
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+}
+
+.themeFeaturedNew .featured-products-module h2 {
+    position: relative;
+    margin-bottom: 25px;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.themeFeaturedNew .container-wrap .row {
+	overflow: hidden;
+}
+
+.themeFeaturedNew .theme_arrow {
+	display: inline-block;
+    width: 25px;
+    height: 40px;
+    border-radius: 3px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primaryColor);
+}
+
+.themeFeaturedNew .owl-nav button {
+	color: #fff !important;
+}
+
+.themeFeaturedNew .theme_arrow.theme_arrow_left {
+    left: 0;
+}
+
+.themeFeaturedNew .theme_arrow.theme_arrow_left::before {
+    content: '\e905';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeFeaturedNew .theme_arrow.theme_arrow_right {
+	right: 0;
+}
+
+.themeFeaturedNew .theme_arrow.theme_arrow_right::before {
+    content: '\e906';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeFeaturedNew .featured-products-module {
+	padding: 0;
+}
+
+.themeFeaturedNew .featured-products-module .featured-product .pricing-actions-display .product-pricing .product-sale-price {
+	color: #333;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.themeFeaturedNew .featured-products-module .featured-product .pricing-actions-display .product-pricing .product-sale-price:after {
+    content: "In Stock";
+    font-size: 12px;
+    background-color: #F2F2F2;
+    display: inline-block;
+    padding: 2px 6px;
+}
+
+.themeFeaturedNew .featured-products-module .product-wrapper-link .product-details-link {
+	height: auto;
+    background: var(--primaryColor);
+    border-radius: 3px !important;
+    transition: all;
+    position: static;
+    color: #fff;
+    font-size: 12px;
+}
+
+.themeFeaturedNew .featured-products-module .featured-products .featured-product {
+	width: 100%;
+    margin-bottom: 0;
+    margin-left: 0;
+    border: 1px solid #ccc;
+    padding: 15px 15px;
+    border-radius: 4px;
+}
+
+.themeFeaturedNew  .featured-products-module .featured-product .details-display {
+	min-height: 80px;
+}
+
+.themeFeaturedNew  .featured-products-module .featured-product .details-display .details-partnum {
+	display: none;
+}
+
+.themeFeaturedNew .featured-products-module .featured-products {
+    position: relative;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.themeFeaturedNew .featured-products-module .product-wrapper-link {
+	border: 0;
+    padding: 0;
+}
+
+.themeFeaturedNew .featured-products-module .featured-product .details-display .details-title {
+	text-align: left;
+    min-height: auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.themeFeaturedNew .featured-products-module .featured-product .details-display .details-title:after {
+	content: url(https://cdn.revolutionparts.io/bbf4278cb14a7308ecdc45046a131974/design/home/rating.png);
+}
+
+.themeFeaturedNew .featured-products-module .featured-product .details-display .product-title {
+	font-size: 18px;
+    text-align: left;
+    font-weight: 400;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.themeFeaturedNew  .featured-products-module .featured-product .image-display .image-wrapper img {
+	margin-bottom: 0;
+    object-fit: contain;
+}
+
+.themeFeaturedNew .featured-products-module .featured-products .featured-product .image-display .image-wrapper {
+	display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* latest catalog */
+.latest_catalog_section {
+	padding: 30px 0;
+}
+
+.latest_catalog_section .container-wrap {
+	padding-bottom: 0 !important;
+	padding-top: 0 !important;
+}
+
+.latest_catalog_title {
+	margin-bottom: 30px;
+}
+
+.latest_catalog_title h3 {
+	font-size: 22px;
+    text-align: left;
+    margin-bottom: 0px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.latest_catalog_list {
+	margin-bottom: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+@media screen and (max-width: 650px) {
+    .latest_catalog_list {
+    	grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+}
+
+.latest_catalog_item.active a {
+	background-color: var(--primaryColor);
+    color: #fff;
+}
+
+.latest_catalog_list li a {
+    display: inline-block;
+	width: 100%;
+    text-align: center;
+    padding: 20px 10px;
+    background-color: #dadfe6;
+    font-size: 16px;
+    color: #475666;
+    font-weight: 600;
+    position: relative;
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 860px) {
+    .latest_catalog_list li a {
+    	font-size: 14px;
+        padding: 15px 6px;
+    }
+}
+
+.latest_catalog_item.active a::before {
+	display: block;
+}
+
+@media screen and (max-width: 650px) {
+    .latest_catalog_item.active a::before {
+    	display: none;
+    }
+}
+
+.latest_catalog_list li a::before {
+	content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -20px;
+    width: 20px;
+    height: 20px;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 15px solid var(--primaryColor);
+    margin: auto;
+    display: none;
+}
+
+.latest_catalog_list li a:hover,
+.latest_catalog_list li a:focus {
+	text-decoration: none;
+}
+
+.latest_catalog_item {
+	border-right: 1px solid #475666;
+}
+
+@media screen and (max-width: 650px) {
+    .latest_catalog_item {
+    	border-right: 0;
+    }
+}
+
+.latest_catalog_item:last-child {
+	border-right: 0;
+}
+
+.theme_cat_tab_content {
+	padding: 0;
+    background-color: #fff;
+}
+
+.theme_cat_tab_content_list {
+	margin-bottom: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+@media screen and (max-width: 1024px) {
+    .theme_cat_tab_content_list {
+    	grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .theme_cat_tab_content_list {
+    	grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.theme_cat_tab_content_wrapper {
+	position: relative;
+}
+
+.theme_cat_tab_content_card {
+	position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    padding: 15px 15px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.theme_cat_tab_content_img img {
+	width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.theme_cat_tab_content_wrapper p {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.theme_tab_link {
+	text-align: left;
+}
+
+.theme_tab_link a {
+	font-size: 14px;
+    color: var(--primaryColor);
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* HP Brand Slides */
+.themeBrandSection {
+	padding: 30px 0;
+}
+
+.themeBrandList {
+	list-style: none;
+    margin-bottom: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    position: relative;
+}
+
+.themeBrandList .theme_arrow {
+	display: inline-block;
+    width: 25px;
+    height: 40px;
+    border-radius: 3px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primaryColor);
+}
+
+.themeBrandList .owl-nav button {
+	color: #fff !important;
+}
+
+.themeBrandList .theme_arrow.theme_arrow_left {
+    left: 0;
+}
+
+.themeBrandList .theme_arrow.theme_arrow_left::before {
+    content: '\e905';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeBrandList .theme_arrow.theme_arrow_right {
+	right: 0;
+}
+
+.themeBrandList .theme_arrow.theme_arrow_right::before {
+    content: '\e906';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeBrandList .owl-nav {
+	opacity: 1;
+    transition: all .3s ease-in-out;
+    height: 0;
+}
+
+@media screen and (max-width: 767px) {
+    .themeBrandList .owl-nav {
+    	display: block;
+        opacity: 1;
+        pointer-events: all;
+    }
+}
+
+.themeBrandList:hover .owl-nav {
+	display: block;
+    opacity: 1;
+    pointer-events: all;
+}
+
+.themeBrandText {
+	margin-bottom: 0;
+    text-align: center;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.themeBrandTitle {
+    position: relative;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.themeBrandTitle p {
+	font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.themeBrandTitle h3 {
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.themeBrandList {
+	display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 20px;
+}
+
+.themeBrandList .themeBrandListItem {
+    border: 1px solid #6E6E6E;
+	flex: 0 0 auto;
+    height: 104px;
+    padding: 24px 32px;
+    position: relative;
+    text-align: center;
+    width: 100%;
+    transition: all .3s ease-in-out;
+}
+
+@media screen and (max-width: 767px) {
+    .themeBrandList .themeBrandListItem {
+    	padding: 10px 10px;
+    }
+}
+
+.themeBrandList .themeBrandListItem:hover {
+	background-color: rgba(226, 227, 229, .5);
+}
+
+.themeBrandList .themeBrandListItem a {
+	display: block;
+    transition: all .3s ease-in-out;
+    height: 100%;
+}
+
+.themeBrandList .themeBrandListItem a img {
+    height: 100%;
+	object-fit: contain;
+}
+
+/* HP Welcome Banner */
+.bparts-button {
+    display: inline-block;
+    text-transform: uppercase; 
+    padding: 10px 20px; 
+    border: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+    width: 150px;
+    line-height: 1.5;
+    background-color: var(--primaryColor);
+    color: #fff !important;
+}
+
+.bparts-button:hover,
+.bparts-button:focus {
+	color: #fff !important;
+}
+
+@media (max-width: 768px) {
+    .bparts-button {
+        max-width: 80%;  
+        padding: 8px 15px;
+    }
+}
+
+
+.welcome-banner {
+    background-color: #efefef;
+    padding: 30px 0;
+}
+
+.welcome-banner .container-wrap {
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+}
+
+.welcome-banner .container-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.welcome-banner .row-full-height-md {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.welcome-banner figure img {
+    max-width: 100%;
+    height: auto;
+	margin-top:  0px;
+	align-items: center;
+    width: 100%;
+}
+
+.welcome-banner .content-wrap-inner {
+    text-align: left;
+    max-width: 500px;
+}
+
+.welcome-banner figure {
+	margin-bottom: 0;
+}
+
+.welcome-banner h1 {
+    font-size: 3rem;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.welcome-banner .row-full-height-md {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .welcome-banner .row-full-height-md {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .welcome-banner .col-md-6 {
+        width: 100%;
+    }
+
+    .welcome-banner figure img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .welcome-banner .content-wrap-inner {
+        padding: 20px;
+    }
+
+    .welcome-banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .welcome-banner p {
+        font-size: 1rem;
+    }
+
+    .welcome-banner .bparts-button {
+        font-size: 1rem;
+        padding: 10px 15px;
+    }
+}
+
+/* Override Yotpo */
+.themeReviewsList .owl-nav {
+	height: 0;
+}
+
+.themeReviewsList .theme_arrow {
+	display: inline-block;
+    width: 25px;
+    height: 40px;
+    border-radius: 3px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primaryColor);
+}
+
+.themeReviewsList .owl-nav button {
+	color: #fff !important;
+}
+
+.themeReviewsList .theme_arrow.theme_arrow_left {
+    left: 0;
+}
+
+.themeReviewsList .theme_arrow.theme_arrow_left::before {
+    content: '\e905';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeReviewsList .theme_arrow.theme_arrow_right {
+	right: 0;
+}
+
+.themeReviewsList .theme_arrow.theme_arrow_right::before {
+    content: '\e906';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+.themeReviewsList .owl-nav {
+	opacity: 1;
+    transition: all .3s ease-in-out;
+    height: 0;
+}
+
+@media screen and (max-width: 767px) {
+    .themeReviewsList .owl-nav {
+    	display: block;
+        opacity: 1;
+        pointer-events: all;
+    }
+}
+
+.themeReviewsList:hover .owl-nav {
+	display: block;
+    opacity: 1;
+    pointer-events: all;
+}
+
+#realReview {
+	background-color: #F2F2F2;
+    padding: 50px 0px;
+}
+
+#realReview .themeBrandTitle {
+	margin-bottom: 30px;
+}
+
+.themeReviewsList {
+	padding: 0px 40px;
+}
+
+.themeReviewsAll {
+	text-align: right;
+    margin-bottom: 30px;
+}
+
+.themeReviewsAll a {
+	color: var(--primaryColor);
+    font-weight: 500;
+}
+
+.themeReviewListCard {
+	background-color: #fff;
+    padding: 20px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.themeReviewListDate {
+	font-size: 12px;
+    margin-bottom: 5px;
+    color: #6E6E6E;
+    text-align: right;
+}
+
+.themeReviewListImgTitle {
+	display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.themeReviewListImg {
+	flex: 0 0 100px;
+}
+
+.themeReviewListImg img {
+	width: 100%;
+    height: 100px;
+    object-fit: contain;
+}
+
+#themeReviewsList .themeReviewListTitle img {
+	width: 100px;
+}
+
+.themeReviewListTitle {
+	height: 65px;
+}
+
+.themeReviewListBody p {
+	margin-bottom: 0;
+    font-size: 14px;
+}
+
+.themeReviewListBody p a {
+	color: var(--primaryColor);
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.themeReviewListBody {
+	margin-bottom: 20px;
+    height: 80px;
+}
+
+.themeReviewListFooter {
+	display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.themeReviewListFooter h3 {
+	margin-bottom: 0;
+}
+
+.themeReviewListFooter p {
+	font-size: 14px;
+    color: var(--primaryColor);
+    margin-bottom: 0;
+}
+
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+#realReview .themeBrandTitle h3 {
+	margin-bottom: 0;
+}
+
+#realReview .container-wrap {
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+#realReview .embeddedRealReviews {
+	margin-top: 0;
+}
+
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper #carousel-top-panel .headline{
+	display: none;
+}
+
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper #carousel-top-panel {
+	padding: 15px 0;
+    margin-bottom: 15px;
+    border-bottom: 0;
+}
+
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper #carousel-top-panel .all-reviews a {
+    font-family: var(--themeFont);
+	color: var(--primaryColor) !important;
+    font-size: 16px;
+    margin-left: 0;
+}
+
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper .yotpo-carousel .small-version .carousel-review-title,
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper #carousel-top-panel .yotpo-num-of-reviews,
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper .yotpo-carousel .carousel-review-body,
+#realReview .yotpo-reviews-carousel .carousel-display-wrapper .yotpo-carousel .carousel-review-author {
+	font-family: var(--themeFont);
+}
+
+#realReview .yotpo-reviews-carousel .yotpo-small-box {
+	display: none;
+}
+
+/* Model Parts & Accessories */
+#modelPartsAccessoriesSection {
+	padding: 60px 0;
+}
+
+#modelPartsAccessoriesSection .container-wrap {
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList {
+	padding-left: 50px;
+	padding-right: 50px;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .owl-nav {
+	height: 0;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .theme_arrow {
+	display: inline-block;
+    width: 25px;
+    height: 40px;
+    border-radius: 3px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primaryColor);
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .owl-nav button {
+	color: #fff !important;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .theme_arrow.theme_arrow_left {
+    left: 0;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .theme_arrow.theme_arrow_left::before {
+    content: '\e905';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .theme_arrow.theme_arrow_right {
+	right: 0;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .theme_arrow.theme_arrow_right::before {
+    content: '\e906';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList .owl-nav {
+	opacity: 1;
+    transition: all .3s ease-in-out;
+    height: 0;
+}
+
+@media screen and (max-width: 767px) {
+    #modelPartsAccessoriesSection .modelPartsAccessoriesList .owl-nav {
+    	display: block;
+        opacity: 1;
+        pointer-events: all;
+    }
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesList:hover .owl-nav {
+	display: block;
+    opacity: 1;
+    pointer-events: all;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListCard a {
+	color: #000;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListCard {
+	border-bottom: 2px solid transparent;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListCard a:hover,
+#modelPartsAccessoriesSection .modelPartsAccessoriesListCard a:focus {
+	text-decoration: none;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListImg {
+	overflow: hidden;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListImg img {
+	transition: all .3s ease-in-out;
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListCard:hover .modelPartsAccessoriesListImg img {
+	transform: scale(1.1);
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListCard:hover {
+	background-color: rgba(110, 110, 110, 0.2);
+    border-bottom: 2px solid var(--primaryColor);
+}
+
+#modelPartsAccessoriesSection .modelPartsAccessoriesListCard p {
+	margin-bottom: 0;
+    padding: 10px 10px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* product page */
+#layout_product .themeNewNNAPDP .themePDPPromoCode {
+	padding: 20px 20px;
+    border: 1px solid rgba(218, 218, 218, 1);
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+#layout_product .themeNewNNAPDP .themePDPPromoCode .themePDPPromoCodeContent {
+	position: relative;
+}
+
+#layout_product .themeNewNNAPDP .themePDPPromoCode p {
+	margin-bottom: 0;
+}
+
+#layout_product .themeNewNNAPDP .themePDPPromoCode .themeBannerTermBox {
+	box-shadow: 1px 1px 12px rgba(0,0,0,0.5);
+    top: 100px;
+}
+
+#page-product {
+	background-color: #fff;
+}
+
+#layout_product .page-content-inner {
+	background-color: #fff;
+    padding-bottom: 60px;
+}
+
+#layout_product .themeNewNNAPDP .product-breadcrumbs-module .page-bread-crumbs {
+	display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#layout_product .themeNewNNAPDP .product-breadcrumbs-module .page-bread-crumbs .fa {
+	position: relative;
+    top: 2px;
+}
+
+#layout_product .themeNewNNAPDP .product-breadcrumbs-module .page-bread-crumbs a {
+	color: var(--primaryColor);
+    font-weight: 400;
+}
+
+#layout_product .themeNewNNAPDP .product-breadcrumbs-module .page-bread-crumbs a.tail {
+	color: rgba(117, 117, 117, 1);
+}
+
+#layout_product .themeNewNNAPDP .container-wrap {
+    max-width: 1400px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout {
+	display: flex;
+    flex-wrap: wrap;
+    margin-left: -10px;
+    margin-right: -10px;
+    padding-bottom: 50px;
+}
+
+@media screen and (max-width: 991px) {
+    #layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout {
+    	gap: 20px;
+    }
+    #layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout:after {
+    	display: none;
+    }
+}
+
+#layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout .page-builder-layout-column {
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+#layout_product .themeNewNNAPDP .product-images-module .product-images .product-main-image-link {
+    min-height: 500px;
+}
+
+@media screen and (max-width: 991px) {
+    #layout_product .themeNewNNAPDP .product-images-module .product-images .product-main-image-link {
+        min-height: 260px;
+    }
+}
+
+#layout_product .themeNewNNAPDP .product-images-module .product-images .product-main-image-link img.centered {
+	width: 100%;
+}
+
+@media screen and (max-width: 991px) {
+	#layout_product .themeNewNNAPDP .product-images-module .product-images .product-main-image-link img.centered {
+    	width: auto;
+    }
+}
+
+#layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout .page-builder-layout-column:nth-child(1) {
+	flex: 0 0 40%;
+    max-width: 40%;
+}
+
+#layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout .page-builder-layout-column:nth-child(2) {
+	flex: 0 0 35%;
+    max-width: 35%;
+}
+
+#layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout .page-builder-layout-column:nth-child(3) {
+	flex: 0 0 25%;
+    max-width: 25%;
+}
+
+@media screen and (max-width: 991px) {
+	#layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout .page-builder-layout-column:nth-child(1),
+    #layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout .page-builder-layout-column:nth-child(2),
+    #layout_product .themeNewNNAPDP .page-builder-layout-row.themeNewNNAPDPProductLayout .page-builder-layout-column:nth-child(3) {
+    	flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-title-module {
+	padding-top: 0;
+    padding-bottom: 0;
+    margin-bottom: 20px;
+}
+
+#layout_product .page-builder-page-layout .page-builder-layout-row+.page-builder-layout-row,
+#layout_product .page-builder-page-layout .page-builder-layout-column.block-modules .page-builder-layout-module+.page-builder-layout-module {
+	margin-top: 0;
+}
+
+#layout_product .themeNewNNAPDP .product-title-module {
+	margin-bottom: 10px;
+    padding-top: 15px;
+}
+
+#layout_product .themeNewNNAPDP .product-title-module:after {
+	content: url(https://cdn.revolutionparts.io/bbf4278cb14a7308ecdc45046a131974/design/home/ratings.png);
+    display: block;
+    margin-top: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-title-module h1.product-title {
+	color: #000;
+    font-size: 24px;
+}
+
+#layout_product .themeNewNNAPDP .inStockSection .links-list {
+	display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#layout_product .themeNewNNAPDP .inStockSection .links-list li {
+	display: inline-block;
+    background-color: #F2F2F2;
+    padding: 2px 8px;
+    color: var(--primaryColor);
+    font-weight: 500;
+    font-size: 12px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-confirmation-module .product-fitment {
+	border-radius: 2px;
+    padding: 12px 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--primaryColor);
+    background-color: var(--primaryColor);
+    text-align: left;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-confirmation-module .product-fitment.no-car-selected i.fa {
+	color: #fff;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-confirmation-module .product-fitment .inline-action-link {
+	padding-top: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-confirmation-module .product-fitment a {
+	color: #fff;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .product-details-title,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-module .product-fitment-title,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies-title,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box-title {
+	display: block;
+    color: #000;
+    padding: 20px 20px 20px 50px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border: 1px solid #6E6E6E;
+    font-size: 16px;
+    text-transform: capitalize;
+    margin-bottom: 0px;
+    margin-top: 10px;
+    cursor: pointer;
+    position: relative;
+    text-transform: uppercase;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .product-details-title::before,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-module .product-fitment-title::before,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies-title::before,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box-title::before {
+	content: "";
+    position: absolute;
+    left: 18px;
+    top: 30px;
+    height: 2px;
+    width: 20px;
+    background-color: var(--primaryColor);
+    transition: all .3s ease-in-out;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .product-details-title:after,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-module .product-fitment-title:after,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies-title:after,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box-title:after {
+	content: "";
+    position: absolute;
+    left: 27px;
+    top: 21px;
+    height: 20px;
+    width: 2px;
+    background-color: var(--primaryColor);
+    transition: all .3s ease-in-out;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .product-details-title.open:after,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-module .product-fitment-title.open:after,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies-title.open:after,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box-title.open:after {
+	opacity: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .product-details-title.open::before,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-module .product-fitment-title.open::before,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies-title.open::before,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box-title.open::before {
+	transform: rotate(180deg);
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .product-details-title.open,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-module .product-fitment-title.open,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies-title.open,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box-title.open {
+	border-bottom: 0;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .field-list-wrapper {
+	padding: 0px 20px 20px 50px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-left: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+    border-bottom: 1px solid #6E6E6E;
+}
+
+@media screen and (max-width: 991px) {
+	#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .field-list-wrapper {
+    	padding: 0px 20px 20px 20px;
+    }
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-confirmation-module .browse-fitting-products .product-name {
+	color: #000;
+    font-weight: 700;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box {
+	margin-left: 0;
+    margin-right: 0;
+    padding: 0px 20px 20px 20px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-left: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+    border-bottom: 1px solid #6E6E6E;
+    display: none;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies {
+	margin-left: 0;
+    margin-right: 0;
+    padding: 0px 20px 20px 20px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-left: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+    border-bottom: 1px solid #6E6E6E;
+    display: none;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies .policy-link,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box .policy-link {
+    height: auto;
+    margin-bottom: 0;
+    padding: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeListProductImage ul {
+	list-style: none;
+    margin-bottom: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-policies-module .product-policies .policy-link a,
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .whats-in-box-module .whats-in-box .policy-link a {
+	background-color: transparent;
+    color: var(--primaryColor);
+   	border-bottom: 1px solid;
+    padding: 0;
+    border-radius: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-fitment-module .fitment-table-wrap {
+	padding: 0px 20px 20px 20px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-left: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+    border-bottom: 1px solid #6E6E6E;
+    display: none;
+    overflow: auto;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .field-list {
+	display: flex;
+    flex-direction: column;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .field-list li {
+	margin: 0;
+    padding: 12px 0;
+    height: auto;
+    border-bottom: 1px solid rgba(218, 218, 218, 1);
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .field-list li h2 {
+	font-family: var(--themeFont) !important;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .field-list li:last-child {
+	border-bottom: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-details-module .field-list li .list-label {
+	font-weight: 400;
+    color: #000;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .product-price .manufacturer-logo {
+	display: none;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .purchase-wrapper .add-to-cart-container {
+    gap: 10px;
+}
+
+@media screen and (max-width: 1251px) {
+	#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .purchase-wrapper .add-to-cart-container {
+    	flex-direction: column;
+    }
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .purchase-wrapper .add-to-cart-container .quantity-control {
+	flex: none;
+    width: auto;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .purchase-wrapper .add-to-cart-container .add-to-cart {
+	flex: 1;
+    width: 100%;
+    background-color: var(--primaryColor);
+    padding: 12px 15px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .quantity-control .quantity-btn {
+	width: 2.5ch;
+    padding: 5px 10px;
+    border: 0;
+    background-color: transparent;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .quantity-control .quantity-display {
+	flex: none;
+    width: 45px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .product-display .field-list {
+	flex: 1;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .product-display .field-list li {
+	display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .product-price .list-label {
+	width: auto;
+    padding-right: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .product-price .list-label {
+	font-size: 14px;
+    font-weight: 400;
+    color: #000;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .product-price .you-save .list-value {
+	display: inline-block;
+    color: rgba(56, 132, 26, 1);
+    padding: 4px 10px;
+    background-color: rgba(243, 250, 240, 1);
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module .purchase-box .product-price .list-label.sale-price-label {
+	font-size: 18px;
+    color: rgba(56, 56, 56, 1);
+    font-weight: 700;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-purchase-module {
+	margin-bottom: 0px;
+    padding: 20px 20px 20px 20px;
+    border-left: 1px solid #6E6E6E;
+    border-top: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module {
+	padding-right: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module {
+	border: 1px solid rgba(218, 218, 218, 1);
+    padding: 10px 10px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-section-title {
+	display: block;
+    color: #000;
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    padding: 10px 0;
+    border-bottom: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .catalog-products {
+	display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .catalog-products .catalog-product {
+    margin-left: 0;
+    margin-right: 0;
+    border: 1px solid rgba(218, 218, 218, 1);
+    padding: 15px 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .search-listing-module .catalog-product .add-to-cart-col .product-purchase-button {
+	width: 100%;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .recommendations .owl-nav {
+	position: absolute;
+    top: -30px;
+    right: 0;
+    display: flex;
+    align-items: center;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .recommendations .owl-nav button {
+	outline: none;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .recommendations .owl-nav button:hover {
+	background-color: transparent;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .recommendations .owl-nav button::before {
+	color: rgba(186, 186, 186, 1);
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .recommendations .owl-nav .owl-prev {
+    width: 20px;
+    height: 20px;
+    display: block;
+    left: -50px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .recommendations .owl-nav .owl-next {
+	width: 20px;
+    height: 20px;
+    display: block;
+    right: 0px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .recommendation-name {
+	color: #000;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-recommended-module .product-recommendations .add-to-cart {
+	border: 1px solid #000;
+    background-color: transparent;
+    color: #000;
+}
+
+#layout_product .themeNewNNAPDP .themeNewNNAPDPProductLayout .product-images-module .product-images .product-main-image-link .enlarge-image-link .fa {
+	color: var(--primaryColor);
+}
+
+#layout_product .themeNewNNAPDP .themeProdSpecialistRow {
+	display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeProdSpecialistColImg img {
+	width: 40px;
+    height: 40px;
+    border-radius: 40px;
+}
+
+#layout_product .themeNewNNAPDP .themeProdSpecialistColImg {
+	flex: 0 0 40px;
+} 
+
+#layout_product .themeNewNNAPDP .themeProdSpecialistColContent h3 {
+	padding: 0;
+    font-size: 14px !important;
+    margin-bottom: 5px !important;
+}
+
+#layout_product .themeNewNNAPDP .themeProdSpecialistButton {
+	display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#layout_product .themeNewNNAPDP .themeProdSpecialistButton a {
+	font-size: 12px;
+    color: #3761BF;
+}
+
+#layout_product .themeNewNNAPDP .themeProdSpecialistButton a:hover,
+#layout_product .themeNewNNAPDP .themeProdSpecialistButton a:focus {
+	color: #3761BF;
+}
+
+#layout_product .themeNewNNAPDP .product-add-cart-button {
+	padding: 10px 10px 20px 10px;
+    border-left: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+}
+
+#layout_product .themeNewNNAPDP .product-add-cart-button .purchase-wrapper .add-to-cart-container .quantity-control {
+	flex: 1;
+    border: 1px solid #AAAAAA;
+}
+
+@media screen and (max-width: 991px) {
+	#layout_product .themeNewNNAPDP .product-add-cart-button .purchase-wrapper .add-to-cart-container .quantity-control {
+    	flex: 0 0 105px;
+    }
+}
+
+#layout_product .themeNewNNAPDP .product-add-cart-button .purchase-wrapper .add-to-cart-container .add-to-cart {
+	flex: 1;
+    width: auto;
+    background-color: var(--primaryColor);
+}
+
+#layout_product .themeNewNNAPDP .product-add-cart-button .purchase-wrapper .add-to-cart-container {
+	flex-wrap: nowrap;
+}
+
+@media screen and (max-width: 1300px) {
+	#layout_product .themeNewNNAPDP .product-add-cart-button .purchase-wrapper .add-to-cart-container {
+    	flex-wrap: wrap;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+	#layout_product .themeNewNNAPDP .product-add-cart-button .purchase-wrapper .add-to-cart-container {
+    	flex-wrap: nowrap;
+        flex-direction: row;
+    }
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceCustomWrap {
+	padding: 40px 10px 10px 10px;
+    border-left: 1px solid #6E6E6E;
+    border-top: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+    position: relative;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceCustomWrap::before {
+	content: url(https://cdn.revolutionparts.io/bbf4278cb14a7308ecdc45046a131974/design/home/bell-notif.png);
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceAmount {
+	font-size: 30px;
+    font-weight: 500;
+    color: #000;
+    padding: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceSave {
+    color: #E81E25;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceComp {
+	font-size: 12px;
+    color: #6E6E6E;
+    margin-bottom: 0;
+    align-items: center;
+    display: flex;
+    gap: 5px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductMonthMessage {
+	font-size: 13px;
+    margin-bottom: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceLink {
+	color: var(--primaryColor);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+#layout_product .themeNewNNAPDP .themeProductMonthMessage span {
+	font-weight: 700;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPricePerMonth {
+	font-size: 24px;
+    font-weight: 500;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPricePerMonth span {
+	font-size: 14px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceHeader {
+	display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceHeader .themeProductOR {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    width: 25px;
+	background-color: #fff;
+    height: 30px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceHeader .themeProductORLine {
+	content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    width: 1px;
+    background-color: #000;
+    margin: auto;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryList {
+	list-style: none;
+    margin-bottom: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard .themeInstoreRange {
+	margin-left: 0;
+    margin-bottom: 8px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard .custom-tooltip-wrapper .custom-tooltip-wrap li {
+	padding: 0;
+    border: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard .custom-tooltip-wrapper .custom-tooltip-wrap li .custom-tooltip-icon img {
+	width: 22px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard .custom-tooltip-wrapper .custom-tooltip-wrap h4 {
+	display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard .custom-tooltip-wrapper svg {
+	width: 12px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard .themeInstoreRange img {
+	width: 80px;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_product .themeNewNNAPDP .themeProductDeliveryCard .themeInstoreRange img {
+    	width: 95px;
+    }
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard .tooltip-anchor {
+    position: relative;
+    top: -10px;
+    right: 18px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard h4 {
+	font-size: 18px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard h5 {
+	margin-bottom: 0;
+    color: var(--primaryColor);
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryCard p {
+	margin-bottom: 5px;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryList li {
+	border: 1px solid var(--primaryColor);
+    border-radius: 3px;
+    padding: 20px 6px 6px 6px;
+    transition: all .3s ease-in-out;
+    position: relative;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryList li:hover,
+#layout_product .themeNewNNAPDP .themeProductDeliveryList li:focus {
+	border: 1px solid var(--secondaryColor);
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryList .selected {
+	position: absolute;
+    right: 10px;
+    top: 5px;
+    opacity: 0;
+    transition: all .3s ease-in-out;
+}
+
+#layout_product .themeNewNNAPDP .themeProductDeliveryList li:hover .selected,
+#layout_product .themeNewNNAPDP .themeProductDeliveryList li:focus .selected {
+	opacity: 1;
+}
+
+#layout_product .themeNewNNAPDP .themeProductPriceRight {
+	padding-left: 10px;
+}
+
+#layout_product .themeNewNNAPDP .themeSpec {
+	margin-top: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-left: 1px solid #6E6E6E;
+    border-bottom: 1px solid #6E6E6E;
+    border-right: 1px solid #6E6E6E;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+    margin-bottom: 20px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewPDPSideboxList {
+	list-style: none;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewPDPSideboxList li:last-child .themeNewPDPSideBoxCard {
+	background-color: #F2F2F2;
+}
+
+#layout_product .themeNewNNAPDP .themeNewPDPSideBoxCard {
+	display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 10px;
+    border: 1px solid #6E6E6E;
+    border-radius: 2px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewPDPSideBoxImg {
+	flex: 0 0 80px;
+}
+
+#layout_product .themeNewNNAPDP .themeNewPDPSideboxContent h3 {
+	text-transform: capitalize;
+    padding: 0;
+}
+
+#layout_product .themeNewNNAPDP .themeNewPDPSideboxContent a {
+	font-size: 12px;
+    color: var(--primaryColor);
+}
+
+#layout_product .themeNewNNAPDP .themeNewPDPSideboxList li:nth-child(3) .themeNewPDPSideboxContent a {
+	font-size: 18px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.fancybox-overlay {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* CART Page */
+#layout_cart {
+	background-color: #f2f2f2;
+}
+
+#layout_cart .themeBreadcrumbsSection .container-wrap {
+	padding-top: 0px;
+	padding-bottom: 0px;
+}
+
+#layout_cart .themeBreadcrumbsSection .page-subheader-component .page-bread-crumbs {
+	display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#layout_cart .themeBreadcrumbsSection .page-subheader-component .page-bread-crumbs a {
+	color: var(--primaryColor);
+    font-weight: 400;
+}
+
+#layout_cart .themeBreadcrumbsSection .page-subheader-component .left-content {
+	padding-bottom: 0;
+}
+
+#layout_cart .cart-page-layout .themeCartSection .cart-other-options {
+	width: 100%;
+    border: 0;
+}
+
+#layout_cart .cart-page-layout .themeCartSection table thead,
+#layout_cart .cart-page-layout .themeCartSection table tfoot {
+	background-color: #fff;
+}
+
+#layout_cart .cart-page-layout .themeCartSection .collect-vin-form-module {
+	border: 0;
+}
+
+#layout_cart .cart-page-layout .themeCartSection .collect-vin-form-module .input-custom .input-form {
+	flex-direction: column;
+    gap: 10px;
+}
+
+#layout_cart .cart-page-layout .themeCartSection .collect-vin-form-module .input-custom .vin-form-button {
+	background-color: var(--primaryColor);
+}
+
+#layout_cart .themeRewardsWrap {
+	padding: 20px 20px;
+    background-color: #fff;
+}
+
+#layout_cart .themeRewardsRow {
+	display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: center;
+}
+
+@media screen and (max-width: 1100px) {
+    #layout_cart .themeRewardsRow {
+    	grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+#layout_cart .themeRewardsLeft {
+	display: flex;
+    gap: 10px;
+}
+
+#layout_cart .themeRewardsCardImg {
+	flex: 0 0 60px;
+}
+
+#layout_cart .themeRewardsText {
+	font-size: 16px;
+    color: #000;
+    margin-bottom: 8px;
+}
+
+#layout_cart .themeRewardsTextOffers {
+	color: var(--primaryColor);
+    margin-bottom: 0;
+}
+
+#layout_cart .themeRewardsText span {
+	font-weight: 700;
+}
+
+#layout_cart .themeCartSingleSKUWrapper {
+	margin-top: 20px;
+    background-color: #fff;
+    padding: 20px 60px;
+}
+
+#layout_cart .themeRewardsRight {
+	display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#layout_cart .themeInstoreWrap {
+	padding: 20px 20px;
+    background-color: #fff;
+}
+
+#layout_cart .themeInstoreTitle h3 {
+	color: #000;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#layout_cart .themeInstoreLocation a {
+	display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--primaryColor);
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+#layout_cart .themeInstoreLocation .find-dealer-icon {
+	display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--primaryColor);
+    text-decoration: underline;
+    cursor: pointer;
+    width: 200px;
+}
+
+#layout_cart .themeCartSection .themeFindDealer {
+	background-color: #fff;
+    padding: 20px 20px;
+}
+
+#layout_cart .themeCartSection .find-dealer-button {
+	font-size: 18px;
+    font-weight: 500;
+    color: var(--primaryColor);
+}
+
+#layout_cart .themeCartSection .fa-location-arrow {
+	display: none;
+}
+
+#layout_cart .themeCartSection .themeFindDealer::before {
+	content: "In-Store Installation";
+    color: #000;
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    display: block;
+    font-weight: 500;
+}
+
+#layout_cart .dealerSelectionModalNew .modal-dialog {
+	max-width: 1700px;
+}
+
+#layout_cart .dealerSelectionModalNew .modal-header {
+	display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#layout_cart .dealerSelectionModalNew .modal-header:after {
+	display: none;
+}
+
+#layout_cart .dealerSelectionModalNew .modal-title {
+	font-size: 30px;
+    color: #000;
+    text-transform: uppercase;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalContent {
+	margin-bottom: 30px;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalContent h4 {
+	font-size: 18px;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalContent p {
+	font-size: 16px;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalContent a {
+	font-size: 14px;
+    color: var(--primaryColor);
+    text-decoration: underline;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalZipContainer {
+	display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalZipContainer .zip-input {
+    border: 1px solid #cfcfcf;
+    border-radius: 5px;
+    margin-right: 5px;
+    padding: 14px 20px;
+    font-size: 18px;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalZipContainer .zip-input::placeholder {
+	font-size: 18px;
+}
+
+#layout_cart .dealerSelectionModalNew .themeSelectionModalZipContainer .call-to-action-button {
+	background-color: var(--primaryColor);
+    border: 0;
+    font-size: 16px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    border-radius: 3px;
+}
+
+#layout_cart .dealerSelectionModalNew .change-dealer-warning {
+	display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+#layout_cart .dealerSelectionModalNew .dealer-flex-row {
+	display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_cart .dealerSelectionModalNew .dealer-flex-row {
+    	flex-direction: column;
+    }
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-container {
+    height: auto;
+    min-width: 200px;
+    width: 35%;
+    background-color: #fff;
+    border: 1px solid #d3d3d3;
+    border-radius: .5em;
+    padding: 1em 1.5em;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_cart .dealerSelectionModalNew .dealers-container {
+    	width: 100%;
+        min-width: 100%;
+    }
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-container h3 {
+    border-bottom: 1px solid #ccc;
+    font-size: 30px;
+    padding-bottom: .5em;
+    text-transform: uppercase;
+    color: #000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-map {
+	flex: 1;
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-list {
+    list-style: none;
+    margin-bottom: 0;
+    height: 340px;
+    overflow: auto;
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-list li {
+	margin-bottom: 30px;
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-list li:last-child {
+	margin-bottom: 0;
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-list li h4 {
+	font-size: 20px;
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-list li p {
+	font-size: 16px;
+}
+
+#layout_cart .dealerSelectionModalNew .dealers-list li .dealers-button a {
+	display: inline-block;
+    padding: 8px 15px;
+    background-color: var(--primaryColor);
+    color: #fff;
+    font-size: 14px;
+    border-radius: 3px;
+}
+
+.themeInstoreRange {
+	display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+.themeInstoreRange img {
+	width: 110px;
+}
+
+.custom-tooltip-wrapper {
+	position: relative;
+}
+.custom-tooltip {
+    position: absolute;
+    background: #333;
+    color: #fff;
+    padding: 20px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    display: none;
+    z-index: 1000;
+    width: 320px;
+}
+
+.custom-tooltip-wrap h3 {
+	color: #fff;
+    text-transform: capitalize;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.custom-tooltip-wrap h4 {
+	align-items: unset !important;
+    flex-direction: column;
+}
+
+.custom-tooltip-icon img {
+	width: 22px;
+}
+
+.custom-tooltip-wrap ul {
+	list-style: none;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.custom-tooltip-wrap ul p {
+	margin-bottom: 0;
+    font-weight: 400;
+    line-height: 20px;
+    font-size: 14px;
+}
+
+.fixLayout .col-md-12 {
+	position: static;
+}
+
+#layout_cart .themeInstoreExpertTitle h4 {
+	display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 16px;
+    flex-wrap: wrap;
+}
+
+#layout_cart .themeInstoreListDate ul {
+	display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    align-items: center;
+    list-style: none;
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 1100px) {
+    #layout_cart .themeInstoreListDate ul {
+    	grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 450px) {
+    #layout_cart .themeInstoreListDate ul {
+    	grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+#layout_cart .themeInstoreListDate ul p {
+	margin-bottom: 0;
+    font-size: 16px;
+    text-align: center;
+    color: #000;
+}
+
+#layout_cart .themeInstoreListDate ul p span {
+	font-weight: 700;
+}
+
+#layout_cart .themeInstoreListDate ul li {
+	border: 1px solid #6E6E6E;
+    padding: 20px 20px;
+    border-radius: 3px;
+    text-align: center;
+}
+
+#layout_cart .themeInstoreListDate ul li:last-child {
+	border: 0;
+    padding: 0;
+}
+
+#layout_cart .themeInstoreListDate ul li:last-child a {
+	font-size: 16px;
+    text-align: center;
+    color: var(--primaryColor);
+    text-decoration: underline;
+}
+
+#layout_cart .themeInstoreExpertTitle {
+	margin-bottom: 30px;
+}
+
+#layout_cart .themeInstoreLocation {
+	margin-bottom: 30px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #D9D9D9;
+}
+
+@media screen and (max-width: 450px) {
+    #layout_cart .themeRewardsRight {
+    	flex-direction: column;
+    }
+}
+
+#layout_cart .themeRewardsContent {
+	flex: 1;
+}
+
+#layout_cart .themeRewardsContent ul {
+	list-style: none;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+#layout_cart .themeRewardsContent ul p {
+	font-size: 16px;
+    margin-bottom: 0;
+}
+
+#layout_cart .themeRewardsContent ul li {
+	display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+#layout_cart .themeRewardsContent ul li:nth-child(2) {
+	border-bottom: 1px solid #F2F2F2;
+}
+
+#layout_cart .themeRewardsContent ul li:nth-child(2) p {
+	color: var(--primaryColor);
+}
+
+#layout_cart .themeRewardsContent ul li:nth-child(3) p {
+	font-weight: 700;
+    color: #000;
+}
+
+#layout_cart .themeRewardsButton a {
+	display: inline-block;
+    padding: 10px 10px;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #000;
+    border: 1px solid #AAAAAA;
+    border-radius: 3px;
+}
+
+#layout_cart .themeRewardsButton a:hover,
+#layout_cart .themeRewardsButton a:focus {
+	text-decoration: none;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_cart .themeCartSingleSKUWrapper {
+    	margin-bottom: 20px;
+    }
+}
+
+#layout_cart .themeCartSingleSKUWrapper::before {
+    content: "BestSellers";
+    display: block;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    margin-left: -35px;
+    color: #000;
+}
+
+#layout_cart .cart-page-layout .cart-description .item-description a {
+	color: #000;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-image-details {
+	flex-direction: column;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-details-col {
+	flex: auto;
+    width: 100%;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-image-col {
+	width: 100%;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-manufacturer .product-manufacturer-data span img {
+	object-fit: contain;
+    width: auto;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-purchase-button .place-order-button {
+	width: 100%;
+    background-color: var(--primaryColor);
+    max-width: 100%;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-details-col .product-partnum-category:after {
+	content: url(https://cdn.revolutionparts.io/bbf4278cb14a7308ecdc45046a131974/design/home/rating.png);
+    display: block;
+    margin-top: 10px;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-manufacturer {
+	display: none;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-partnum-category .catalog-product-id strong {
+	display: none;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .product-partnum-category .catalog-product-id a {
+	color: var(--primaryColor);
+    text-decoration: underline;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .sale-price {
+	display: flex;
+    justify-content: space-between;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module .catalog-product .sale-price:after {
+	content: "In Stock";
+    font-size: 12px;
+    background-color: #F2F2F2;
+    display: inline-block;
+    padding: 2px 6px;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .product-additional-info-module {
+	width: 99%;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .owl-nav {
+	height: 0;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .theme_arrow {
+	display: inline-block;
+    width: 25px;
+    height: 40px;
+    border-radius: 3px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primaryColor);
+}
+
+#layout_cart .themeCartSingleSKUWrapper .owl-nav button {
+	color: #fff !important;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .theme_arrow.theme_arrow_left {
+    left: 20px;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .theme_arrow.theme_arrow_left::before {
+    content: '\e905';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .theme_arrow.theme_arrow_right {
+	right: 20px;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .theme_arrow.theme_arrow_right::before {
+    content: '\e906';
+    font-family: "iconmoon";
+    font-weight: 400;
+    color: #fff;
+}
+
+#layout_cart .themeCartSingleSKUWrapper .owl-nav {
+	opacity: 1;
+    transition: all .3s ease-in-out;
+    height: 0;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_cart .themeCartSingleSKUWrapper .owl-nav {
+    	display: block;
+        opacity: 1;
+        pointer-events: all;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+	#layout_cart .themeCartSection .cart-image, 
+    #layout_cart .themeCartSection .cart-price {
+    	display: none;
+    }
+}
+
+#layout_cart .cart-page-layout #purchase_bar_checkout {
+	background-color: var(--primaryColor);
+}
+
+/* Category Page - DSeo Page - Search Page */
+#themeDynamicCategorySection .container-wrap {
+	padding-top: 0 !important;
+}
+
+#themeDynamicCategorySection .themeCategoryFilterLinkList .links-list {
+	display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    list-style: none !important;
+    padding-bottom: 15px !important;
+    padding-left: 0 !important;
+    border-bottom: 2px solid #F2F2F2;
+}
+
+#themeDynamicCategorySection .themeCategoryFilterLinkList .links-list li:first-child a {
+	padding-left: 40px;
+}
+
+#themeDynamicCategorySection .themeCategoryFilterLinkList .links-list li:first-child a::before {
+	content: url('data:image/svg+xml,<svg width="19" height="12" viewBox="0 0 19 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18.875 0.6875H0.125V2.5625H18.875V0.6875Z" fill="black"/><path d="M15.75 5.0625H3.25V6.9375H15.75V5.0625Z" fill="black"/><path d="M12 9.4375H7V11.3125H12V9.4375Z" fill="black"/></svg>');
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+
+#themeDynamicCategorySection .themeCategoryFilterLinkList .links-list li a {
+	text-transform: uppercase;
+    display: inline-block;
+    font-weight: 600;
+    color: #000;
+    font-size: 14px;
+    padding: 8px 15px;
+    border: 2px solid #F2F2F2;
+    border-radius: 2px;
+    transition: all .3s ease-in-out;
+    position: relative;
+}
+
+#themeDynamicCategorySection .themeCategoryFilterLinkList .links-list li a:hover,
+#themeDynamicCategorySection .themeCategoryFilterLinkList .links-list li a:focus {
+	text-decoration: none;
+    border: 2px solid var(--secondaryColor);
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-products {
+	display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+@media screen and (max-width: 1024px) {
+    #themeDynamicCategorySection .search-listing-module .catalog-products {
+    	grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 767px) {
+    #themeDynamicCategorySection .search-listing-module .catalog-products {
+    	grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 550px) {
+    #themeDynamicCategorySection .search-listing-module .catalog-products {
+    	grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-products .catalog-product {
+	margin-left: 0;
+    margin-right: 0;
+    display: flex;
+    flex-direction: column;
+    border: 0;
+    padding: 0;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-products .catalog-product:hover .product-image-col {
+	border: 1px solid var(--secondaryColor);
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-products .catalog-product .product-image-col,
+#themeDynamicCategorySection .search-listing-module .catalog-products .catalog-product .product-details-col,
+#themeDynamicCategorySection .search-listing-module .catalog-products .catalog-product .add-to-cart-col {
+	width: 100%;
+    padding: 0;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .product-partnum-category .catalog-product-id strong {
+	display: none;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-products .catalog-product .product-image-col {
+	border: 1px solid #EDEDED;
+    padding: 15px 15px;
+    margin-bottom: 20px;
+    transition: all .3s ease-in-out;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-products .catalog-product .add-to-cart-col {
+    margin-block-start: auto;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .product-details-col h2 {
+	color: #000;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .product-partnum-category .catalog-product-id a {
+	color: var(--primaryColor);
+    text-decoration: underline;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .list-price {
+	text-align: left;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .sale-price {
+	text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .sale-price:after {
+	content: "In Stock";
+    font-size: 12px;
+    background-color: #F2F2F2;
+    display: inline-block;
+    padding: 2px 6px;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .product-more-info {
+	display: none;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .product-partnum-category:after {
+	content: url(https://cdn.revolutionparts.io/bbf4278cb14a7308ecdc45046a131974/design/home/rating.png);
+    display: block;
+    margin-top: 10px;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .product-manufacturer {
+	display: none;
+}
+
+#themeDynamicCategorySection .search-listing-module .catalog-product .add-to-cart-col .product-purchase-button .add-to-cart {
+	background-color: var(--primaryColor);
+}
+
+#themeDynamicCategorySection .search-listing-module .search-pagination a {
+	color: var(--primaryColor);
+}
+
+#themeDynamicCategorySection .themeCategoryFlyoutFilter {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    background-color: #F2F2F2;
+    margin-top: 0 !important;
+    width: 472px;
+    z-index: 999;
+    padding: 30px 30px;
+    overflow: auto;
+    transform: translateX(-1000px);
+    transition: all .3s ease-in-out;
+}
+
+.openFilterFlyout {
+	overflow: hidden;
+}
+
+.openFilterFlyout #themeDynamicCategorySection .themeCategoryFlyoutFilter {
+	transform: translateX(0);
+}
+
+.openFilterFlyout::before {
+	content: "";
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 99;
+}
+
+#themeDynamicCategorySection .vehicle-filter-container {
+	border: 0;
+    padding: 0;
+    background-color: transparent;
+}
+
+#themeDynamicCategorySection .search-facets-module {
+	padding: 0;
+}
+
+#themeDynamicCategorySection .vehicle-filter-container .refine-reset, 
+#themeDynamicCategorySection .vehicle-filter-container .refine-submit {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 14px;
+}
+
+#themeDynamicCategorySection .search-facets-module .facet-title {
+	display: block;
+    margin-bottom: 15px;
+    padding: 10px 0;
+    border-bottom: 2px solid var(--secondaryColor);
+    text-transform: uppercase;
+}
+
+#themeDynamicCategorySection .multi-select-facet .show-less, 
+#themeDynamicCategorySection .multi-select-facet .show-more {
+	font-size: 14px;
+    text-decoration: underline;
+    color: var(--primaryColor);
+}
+
+#themeDynamicCategorySection .desktop-search-filters {
+	display: none;
+}
+
+#themeDynamicCategorySection #filters-overlay {
+	display: block;
+    top: 0;
+}
+
+@media screen and (max-width: 767px) {
+	#themeDynamicCategorySection #mobile-filters-button {
+		display: none;
+    } 
+    .openFilterFlyout #themeDynamicCategorySection #filters-overlay {
+    	display: block;
+        top: 50px;
+    }
+}
+
+/* Vehicle Picker Page */
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection {
+    background-image: url(https://cdn.revolutionparts.io/bbf4278cb14a7308ecdc45046a131974/design/home/vpage/vpage_year_bg.png);
+	background-size: contain;
+    background-position: bottom right;
+    background-repeat: no-repeat;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection {
+    	background-image: none;
+    }
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeCategorySection {
+	padding: 30px 0;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedSection {
+	padding: 30px 0;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicle .themeDreamVehicleTabCategory {
+	display: block !important;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicleTabList li {
+	pointer-events: none;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedList .themeVFeaturedItem {
+	width: 100%;
+    margin-bottom: 0;
+    margin-left: 0;
+    border: 1px solid #ccc;
+    padding: 15px 15px;
+    border-radius: 4px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedList .themeVFeaturedItem a {
+    color: #333;
+    font-size: 14px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedList .themeVFeaturedImg {
+	display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    max-height: 220px;
+    max-width: 100%;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedList .themeVFeaturedImg img {
+	margin: 0 auto 0px;
+    max-height: 100%;
+    max-width: 100%;
+    position: relative;
+    object-fit: contain;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedList .themeVFeaturedContent h4 {
+	min-height: 80px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedList .themeVFeaturedContent p {
+	margin-bottom: 0;
+    margin-top: 15px;
+    color: var(--primaryColor);
+    border: 2px solid var(--primaryColor);
+    background: #fff;
+    border-radius: 3px !important;
+    font-size: 12px;
+    display: block;
+    text-align: center;
+    font-weight: 700;
+    padding: 10px 15px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedSection .themeVFeaturedTitle h3 {
+	font-size: 28px;
+    margin-bottom: 0;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVFeaturedSection .themeVFeaturedTitle {
+	margin-bottom: 30px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicle {
+	padding-top: 0px;
+	padding-bottom: 40px;
+}
+
+#layout_oem-vehicle-picker  .oem-vehicle-picker-module .dynamic-content.top {
+	margin-bottom: 0;
+}
+
+#layout_oem-vehicle-picker  .oem-vehicle-picker-module #vehicle-data-lists {
+	margin-top: 2em;
+	margin-bottom: 2em;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVAboutTitle h3 {
+	font-size: 28px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicleTab {
+	margin-bottom: 40px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .container-wrap {
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeNewDynamicContentLayoutHeader {
+	padding: 20px 0;
+    background-color: var(--secondaryColor);
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeNewDynamicContentLayoutHeader .page-builder-layout-module {
+	max-width: 1250px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeNewDynamicContentLayoutHeader .page-subheader-component h1 {
+	margin-top: 0;
+    margin-bottom: 0;
+    color: #000;
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 767px) {
+	#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeNewDynamicContentLayoutHeader .page-subheader-component h1 {
+    	font-size: 20px;
+    }
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeNewDynamicContentLayoutHeader .page-subheader-component .left-content {
+	padding: 0;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeNewDynamicContentLayoutHeader .page-subheader-component h3 {
+	display: none;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeNewDynamicContentLayoutBody {
+	margin-top: 0;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVContainer {
+	max-width: 1250px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerSection {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center left;
+	padding-top: 10px;
+	padding-bottom: 10px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerWrap {
+	padding: 25px 25px;
+    max-width: 530px;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerWrap {
+    	padding: 18px 18px;
+    }
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerContent h3 {
+	font-size: 30px;
+    line-height: 44px;
+    font-weight: 600;
+    letter-spacing: -1.4px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+@media screen and (max-width: 767px) {
+    #layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerContent h3 {
+    	font-size: 24px;
+        line-height: 34px;
+    }
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerContent p {
+	margin-bottom: 15px;
+    font-size: 14px;
+    color: #fff;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerButtonList {
+	display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 0px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerButtonList .withColor {
+	color: #000;
+    background-color: var(--secondaryColor);
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--secondaryColor);
+    display: inline-block;
+    max-width: 150px;
+    width: 100%;
+    padding: 10px 10px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerButtonList .withColor.withColorWhite {
+	background-color: #fff;
+    color: #0068b3;
+    display: none;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerButtonDownload {
+	display: none;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerButtonDownload a {
+	color: #000;
+    text-transform: uppercase;
+    font-size: 12px;
+    text-decoration: underline;
+    position: relative;
+    padding-left: 30px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeVBannerButtonDownload a::before {
+	content: url('data:image/svg+xml,<%3Fxml version="1.0" %3F><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><title/><g data-name="Layer 23" id="Layer_23"><path d="M21,31H8a3,3,0,0,1-3-3V22a3,3,0,0,1,3-3H21a3,3,0,0,1,3,3v6A3,3,0,0,1,21,31ZM8,21a1,1,0,0,0-1,1v6a1,1,0,0,0,1,1H21a1,1,0,0,0,1-1V22a1,1,0,0,0-1-1Z"/><path d="M25,16H15a1,1,0,0,1-.92-.62,1,1,0,0,1,.21-1.09l10-10a1,1,0,0,1,1.09-.21A1,1,0,0,1,26,5V15A1,1,0,0,1,25,16Zm-7.59-2H24V7.41Z"/><path d="M10.28,22.29a1.62,1.62,0,0,1,1.19.48A1.57,1.57,0,0,1,12,23.94a1.6,1.6,0,0,1-.49,1.17,1.65,1.65,0,0,1-1.19.47H9.42v1.61h-1v-4.9Zm0,2.39a.64.64,0,0,0,.51-.22.7.7,0,0,0,.21-.52.73.73,0,0,0-.21-.54.66.66,0,0,0-.51-.21H9.42v1.49Z"/><path d="M14.53,22.29a2.24,2.24,0,0,1,1.68.71,2.57,2.57,0,0,1,0,3.48,2.2,2.2,0,0,1-1.68.71H12.58v-4.9Zm0,4a1.34,1.34,0,0,0,1-.43,1.71,1.71,0,0,0,0-2.2,1.37,1.37,0,0,0-1-.42h-1v3.05Z"/><path d="M20.5,23.22h-2v1.16h1.91v.92H18.54v1.89h-1v-4.9H20.5Z"/><path d="M40,43H33.43a1,1,0,0,1,0-2H40a1,1,0,0,0,1-1V7a1,1,0,0,0-1-1H25.41L16,15.41V20a1,1,0,0,1-2,0V15a1,1,0,0,1,.29-.71l10-10A1,1,0,0,1,25,4H40a3,3,0,0,1,3,3V40A3,3,0,0,1,40,43Z"/><path d="M30.57,43H17a3,3,0,0,1-3-3V30a1,1,0,0,1,2,0V40a1,1,0,0,0,1,1H30.57a1,1,0,0,1,0,2Z"/><path d="M32,45a1,1,0,0,1-.81-.42l-5-7A1,1,0,0,1,27,36h1V31a1,1,0,0,1,1-1h6a1,1,0,0,1,1,1v5h1a1,1,0,0,1,.81,1.58l-5,7A1,1,0,0,1,32,45Zm-3.06-7L32,42.28,35.06,38H35a1,1,0,0,1-1-1V32H30v5a1,1,0,0,1-1,1Z"/></g></svg>');
+    position: absolute;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    top: -2px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .oem-vehicle-picker-module #vehicle-data-lists {
+	max-width: 1250px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicleTabContent {
+	max-width: 1250px;
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicleTabContentList li {
+	flex: 0 0 20%;
+    max-width: 20%;
+}
+
+@media screen and (max-width: 767px) {
+	#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicleTabContentList li {
+    	flex: 0 0 33.33333%;
+        max-width: 33.33333%;
+    }
+}
+
+@media screen and (max-width: 500px) {
+	#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .themeDreamVehicleTabContentList li {
+    	flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .oem-vehicle-picker-module a {
+	color: var(--primaryColor);
+}
+
+#layout_oem-vehicle-picker .themeNewDynamicContentLayoutSection .oem-vehicle-picker-module .vehicle-column a:hover {
+	border-color: var(--primaryColor);
+}
+
+/* catalog page */
+.themeCatalogBedAccContent03Smart .themeCatalogBedAccList03 {
+	padding: 20px 0;
+}
+
+.themeCatalogBedAccSmartRow {
+	display: flex;
+    flex-wrap: wrap;
+    margin-left: -10px;
+    margin-right: -10px;
+    row-gap: 20px;
+}
+
+.themeCatalogBedAccSmartCol04 {
+	flex: 0 0 45%;
+    max-width: 45%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.themeCatalogBedAccSmartCol08 {
+	flex: 0 0 55%;
+    max-width: 55%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.themeCatalogBedAccSmartCol {
+	flex: 0 0 50%;
+    max-width: 50%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+@media screen and (max-width: 767px) {
+	.themeCatalogBedAccSmartCol04,
+    .themeCatalogBedAccSmartCol08 {
+    	flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+.themeCatalogBedAccSmartWrap {
+	position: relative;
+}
+
+.themeCatalogBedAccSmartContent {
+	position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    padding: 20px 20px;
+    text-align: center;
+}
+
+.themeCatalogBedAccSmartContent h3 {
+	font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.themeCatalogBedAccSmartContent p {
+	margin-bottom: 0;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.themeCatalogBedAccWrap04 {
+	overflow: hidden;
+}
+
+.themeCatalogBedAccWrap03 {
+	overflow: hidden;
+}
+
+.themeCatalogRam1500Content {
+	text-align: center;
+    color: #fff;
+    padding: 15px 15px;
+}
+
+.themeCatalogRam1500Content h3 {
+	font-size: 22px;
+}
+
+.themeCatalogRam1500Content p {
+	margin-bottom: 0;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 767px) {
+    .themeCatalogRam1500Content p {
+    	font-size: 12px;
+    }
+    .themeCatalogRam1500Content h3 {
+        font-size: 18px;
+    }
+}
+
+.themeCatalogRam1500Img img {
+    object-fit: cover;
+    width: 100%;
+}
+
+.themeCatalogFloorRowGray {
+	background-color: #1a1a1a;
+}
+
+.themeCatalogFloorRowBlack {
+	background-color: #000;
+}
+
+@media screen and (max-width: 767px) {
+    .themeCatalogFloorRowBlack {
+    	flex-direction: column-reverse;
+    }
+}
+
+.themeCatalogFloorRowGrayLigt {
+	background-color: #404040;
+}
+
+.themeVehicleHotspotList,
+.themeVehicleHotspotProdList {
+	list-style: none;
+    margin-bottom: 0;
+}
+
+.themeVehicleHotspotListHeader {
+	padding: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.themeVehicleHotspotListHeader img {
+	width: 55px;
+}
+
+.themeVehicleHotspotListHeader h3 {
+	margin-bottom: 0;
+    text-transform: uppercase;
+}
+
+.themeVehicleHotspotListContainer {
+	background-color: #000;
+}
+
+.themeVehicleHotspotListRow {
+	display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.themeVehicleHotspotListImg img {
+	width: 100%;
+}
+
+.themeVehicleHotspotListImg {
+	position: relative;
+}
+
+.themeVehicleHotspotClickableItem {
+	position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    color: #0068b3;
+    border: 2px solid var(--primaryColor);
+    border-radius: 30px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.themeVehicleHotspotClickableItem.active {
+	background-color: var(--secondaryColor);
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.themeVehicleHotspotClickableItem.active a {
+	color: #fff;
+}
+
+/* clickable vpage 01 */
+.themeVehicleHotspotClickableItem01:nth-child(1) {
+    top: 145px;
+    left: 120px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(1) {
+	top: 220px;
+    left: 165px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(1) {
+	top: 230px;
+    left: 100px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(1) {
+	top: 225px;
+    left: 235px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(1) {
+	top: 90px;
+    left: 400px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(1) {
+	top: 330px;
+    left: 170px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(1) {
+	top: 200px;
+    left: 100px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(1) {
+	top: 230px;
+    left: 220px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(1) {
+	top: 315px;
+    left: 260px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(1) {
+	top: 315px;
+    left: 260px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(1) {
+	top: 260px;
+    left: 120px;
+}
+
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(1) {
+    	top: calc(80px + (145 - 80) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(65px + (120 - 65) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(1) {
+        top: calc(130px + (220 - 130) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(90px + (165 - 90) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(1) {
+        top: calc(135px + (230 - 135) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(55px + (100 - 55) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(1) {
+        top: calc(130px + (225 - 130) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(140px + (235 - 140) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(1) {
+        top: calc(50px + (90 - 50) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(240px + (400 - 240) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(1) {
+        top: calc(195px + (330 - 195) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(100px + (170 - 100) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(1) {
+        top: calc(115px + (200 - 115) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(60px + (100 - 60) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(1) {
+        top: calc(130px + (230 - 130) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(130px + (220 - 130) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(1) {
+        top: calc(190px + (315 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(155px + (260 - 155) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(1) {
+        top: calc(190px + (315 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(155px + (260 - 155) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(1) {
+        top: calc(155px + (260 - 155) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(65px + (120 - 65) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(1) {
+    	top: calc(30px + (120 - 30) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(30px + (97 - 30) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(1) {
+        top: calc(65px + (190 - 65) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(50px + (135 - 50) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(1) {
+        top: calc(70px + (195 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(25px + (85 - 25) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(1) {
+        top: calc(65px + (190 - 65) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(70px + (205 - 70) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(1) {
+        top: calc(20px + (70 - 20) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(130px + (340 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(1) {
+        top: calc(110px + (290 - 110) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(50px + (150 - 50) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(1) {
+        top: calc(60px + (170 - 60) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(25px + (80 - 25) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(1) {
+        top: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(1) {
+        top: calc(100px + (280 - 100) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(80px + (230 - 80) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(1) {
+        top: calc(100px + (280 - 100) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(80px + (230 - 80) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(1) {
+        top: calc(85px + (225 - 85) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(35px + (100 - 35) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 02 */
+.themeVehicleHotspotClickableItem01:nth-child(2) {
+    top: 170px;
+    left: 270px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(2) {
+    top: 205px;
+    left: 300px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(2) {
+    top: 220px;
+    left: 170px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(2) {
+    top: 90px;
+    left: 380px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(2) {
+    top: 70px;
+    left: 440px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(2) {
+    top: 280px;
+    left: 160px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(2) {
+    top: 180px;
+    left: 190px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(2) {
+    top: 200px;
+    left: 260px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(2) {
+    top: 120px;
+    left: 310px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(2) {
+    top: 290px;
+    left: 210px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(2) {
+    top: 170px;
+    left: 410px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(2) {
+    	top: calc(100px + (170 - 100) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(155px + (270 - 155) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(2) {
+    	top: calc(110px + (205 - 110) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(180px + (300 - 180) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(2) {
+    	top: calc(135px + (220 - 135) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(100px + (170 - 100) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(2) {
+    	top: calc(50px + (90 - 50) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(230px + (380 - 230) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(2) {
+    	top: calc(40px + (70 - 40) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(270px + (440 - 270) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(2) {
+    	top: calc(160px + (280 - 160) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(90px + (160 - 90) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(2) {
+    	top: calc(95px + (180 - 95) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(100px + (190 - 100) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(2) {
+    	top: calc(115px + (200 - 115) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(160px + (260 - 160) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(2) {
+    	top: calc(65px + (120 - 65) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(185px + (310 - 185) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(2) {
+    	top: calc(170px + (290 - 170) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(120px + (210 - 120) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(2) {
+    	top: calc(100px + (170 - 100) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(240px + (410 - 240) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(2) {
+    	top: calc(45px + (140 - 45) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(75px + (210 - 75) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(2) {
+    	top: calc(55px + (170 - 55) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(95px + (260 - 95) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(2) {
+    	top: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(60px + (150 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(2) {
+    	top: calc(20px + (80 - 20) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(120px + (330 - 120) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(2) {
+    	top: calc(10px + (60 - 10) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(160px + (380 - 160) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(2) {
+    	top: calc(80px + (250 - 80) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(50px + (140 - 50) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(2) {
+    	top: calc(45px + (150 - 45) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(60px + (165 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(2) {
+    	top: calc(60px + (170 - 60) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(100px + (240 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(2) {
+    	top: calc(30px + (100 - 30) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(100px + (260 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(2) {
+    	top: calc(90px + (240 - 90) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(50px + (170 - 50) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(2) {
+    	top: calc(55px + (140 - 55) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(130px + (350 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 03 */
+.themeVehicleHotspotClickableItem01:nth-child(3) {
+    top: 220px;
+    left: 320px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(3) {
+    top: 160px;
+    left: 510px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(3) {
+    top: 120px;
+    left: 290px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(3) {
+    top: 185px;
+    right: 180px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(3) {
+    top: 60px;
+    right: 250px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(3) {
+    top: 180px;
+    right: 530px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(3) {
+    top: 180px;
+    right: 530px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(3) {
+    top: 240px;
+    right: 420px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(3) {
+    top: 95px;
+    right: 295px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(3) {
+    bottom: 160px;
+    left: 110px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(3) {
+    bottom: 360px;
+    left: 445px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(3) {
+    	top: calc(130px + (220 - 130) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(190px + (320 - 190) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(3) {
+    	top: calc(85px + (160 - 85) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(300px + (510 - 300) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(3) {
+    	top: calc(70px + (120 - 70) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(170px + (290 - 170) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(3) {
+    	top: calc(100px + (185 - 100) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(100px + (180 - 100) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(3) {
+    	top: calc(30px + (60 - 30) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(140px + (250 - 140) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(3) {
+    	top: calc(100px + (180 - 100) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(310px + (530 - 310) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(3) {
+    	top: calc(100px + (180 - 100) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(310px + (530 - 310) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(3) {
+    	top: calc(145px + (240 - 145) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(250px + (420 - 250) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(3) {
+    	top: calc(50px + (95 - 50) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(170px + (295 - 170) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(3) {
+    	bottom: calc(90px + (160 - 90) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(70px + (110 - 70) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(3) {
+    	bottom: calc(210px + (360 - 210) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(260px + (445 - 260) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(3) {
+    	top: calc(60px + (180 - 60) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(100px + (285 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(3) {
+    	top: calc(40px + (130 - 40) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(165px + (440 - 165) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(3) {
+    	top: calc(30px + (100 - 30) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(100px + (250 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(3) {
+    	top: calc(45px + (155 - 45) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(45px + (150 - 45) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(3) {
+    	top: calc(10px + (55 - 10) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(60px + (200 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(3) {
+    	top: calc(50px + (155 - 50) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(165px + (455 - 165) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(3) {
+    	top: calc(50px + (155 - 50) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(165px + (455 - 165) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(3) {
+    	top: calc(75px + (210 - 75) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(130px + (360 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(3) {
+    	top: calc(20px + (70 - 20) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(85px + (250 - 85) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(3) {
+    	bottom: calc(40px + (130 - 40) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(20px + (100 - 20) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(3) {
+    	bottom: calc(115px + (310 - 115) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(140px + (380 - 140) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 04 */
+.themeVehicleHotspotClickableItem01:nth-child(4) {
+    top: 170px;
+    right: 235px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(4) {
+    top: 105px;
+    right: 210px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(4) {
+    top: 70px;
+    right: 360px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(4) {
+    top: 310px;
+    right: 115px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(4) {
+    top: 140px;
+    right: 270px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(4) {
+    top: 150px;
+    right: 480px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(4) {
+    top: 165px;
+    right: 65px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(4) {
+    top: 240px;
+    right: 110px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(4) {
+    top: 280px;
+    right: 160px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(4) {
+    top: 240px;
+    left: 130px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(4) {
+    top: 120px;
+    left: 490px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(4) {
+    	top: calc(95px + (170 - 95) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(140px + (235 - 140) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(4) {
+    	top: calc(60px + (105 - 60) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(125px + (210 - 125) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(4) {
+    	top: calc(30px + (70 - 30) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(220px + (360 - 220) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(4) {
+    	top: calc(185px + (310 - 185) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(60px + (115 - 60) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(4) {
+    	top: calc(85px + (140 - 85) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(160px + (270 - 160) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(4) {
+    	top: calc(80px + (150 - 80) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(280px + (480 - 280) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(4) {
+    	top: calc(95px + (165 - 95) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(30px + (65 - 30) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(4) {
+    	top: calc(150px + (240 - 150) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(60px + (110 - 60) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(4) {
+    	top: calc(170px + (280 - 170) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(90px + (160 - 90) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(4) {
+    	top: calc(130px + (240 - 130) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(75px + (130 - 75) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(4) {
+    	top: calc(70px + (120 - 70) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(290px + (490 - 290) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(4) {
+    	top: calc(55px + (150 - 55) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(65px + (205 - 65) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(4) {
+    	top: calc(30px + (90 - 30) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(50px + (180 - 50) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(4) {
+    	top: calc(10px + (60 - 10) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(100px + (300 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(4) {
+    	top: calc(95px + (270 - 95) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(25px + (100 - 25) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(4) {
+    	top: calc(40px + (120 - 40) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(80px + (230 - 80) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(4) {
+    	top: calc(30px + (120 - 30) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(140px + (415 - 140) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(4) {
+    	top: calc(50px + (140 - 50) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(10px + (55 - 10) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(4) {
+    	top: calc(70px + (215 - 70) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(30px + (95 - 30) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(4) {
+    	top: calc(90px + (240 - 90) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(40px + (140 - 40) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(4) {
+    	top: calc(60px + (200 - 60) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(30px + (100 - 30) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(4) {
+    	top: calc(40px + (100 - 40) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(160px + (420 - 160) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 05 */
+.themeVehicleHotspotClickableItem01:nth-child(5) {
+    top: 250px;
+    right: 250px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(5) {
+    top: 190px;
+    right: 80px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(5) {
+    top: 110px;
+    right: 180px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(5) {
+    top: 330px;
+    right: 210px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(5) {
+    top: 180px;
+    right: 150px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(5) {
+    top: 280px;
+    right: 390px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(5) {
+    top: 315px;
+    right: 140px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(5) {
+    top: 315px;
+    right: 70px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(5) {
+    top: 390px;
+    right: 170px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(5) {
+    top: 60px;
+    right: 400px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(5) {
+    top: 170px;
+    right: 200px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(5) {
+    	top: calc(150px + (250 - 150) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(150px + (250 - 150) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(5) {
+    	top: calc(110px + (190 - 110) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(40px + (80 - 40) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(5) {
+    	top: calc(60px + (110 - 60) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(100px + (180 - 100) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(5) {
+    	top: calc(195px + (330 - 195) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(120px + (210 - 120) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(5) {
+    	top: calc(110px + (180 - 110) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(80px + (150 - 80) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(5) {
+    	top: calc(160px + (280 - 160) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(230px + (390 - 230) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(5) {
+    	top: calc(180px + (315 - 180) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(80px + (140 - 80) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(5) {
+    	top: calc(185px + (315 - 185) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(35px + (70 - 35) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(5) {
+    	top: calc(230px + (390 - 230) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(100px + (170 - 100) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(5) {
+    	top: calc(30px + (60 - 30) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(240px + (400 - 240) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(5) {
+    	top: calc(100px + (170 - 100) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(115px + (200 - 115) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(5) {
+    	top: calc(90px + (215 - 90) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(65px + (200 - 65) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(5) {
+    	top: calc(50px + (160 - 50) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(10px + (70 - 10) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(5) {
+    	top: calc(20px + (90 - 20) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(50px + (150 - 50) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(5) {
+    	top: calc(100px + (280 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(60px + (180 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(5) {
+    	top: calc(50px + (150 - 50) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(35px + (130 - 35) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(5) {
+    	top: calc(80px + (240 - 80) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(120px + (330 - 120) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(5) {
+    	top: calc(100px + (265 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(45px + (125 - 45) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(5) {
+    	top: calc(100px + (270 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(10px + (55 - 10) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(5) {
+    	top: calc(120px + (340 - 120) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(40px + (140 - 40) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(5) {
+    	top: calc(10px + (50 - 10) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(130px + (340 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(5) {
+    	top: calc(50px + (150 - 50) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(60px + (160 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 06 */
+.themeVehicleHotspotClickableItem01:nth-child(6) {
+    top: 300px;
+    right: 300px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(6) {
+    top: 220px;
+    right: 145px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(6) {
+    top: 160px;
+    right: 110px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(6) {
+    top: 310px;
+    right: 300px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(6) {
+    top: 195px;
+    right: 205px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(6) {
+    top: 330px;
+    right: 450px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(6) {
+    top: 300px;
+    right: 200px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(6) {
+    top: 280px;
+    right: 120px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(6) {
+    top: 390px;
+    right: 420px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(6) {
+    top: 100px;
+    right: 340px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(6) {
+    top: 240px;
+    right: 120px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(6) {
+    	top: calc(170px + (300 - 170) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(180px + (300 - 180) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(6) {
+    	top: calc(130px + (220 - 130) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(80px + (145 - 80) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(6) {
+    	top: calc(90px + (160 - 90) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(60px + (110 - 60) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(6) {
+    	top: calc(185px + (310 - 185) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(160px + (300 - 160) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(6) {
+    	top: calc(120px + (195 - 120) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(115px + (205 - 115) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(6) {
+    	top: calc(190px + (330 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(260px + (450 - 260) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(6) {
+    	top: calc(180px + (300 - 180) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(110px + (200 - 110) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(6) {
+    	top: calc(180px + (280 - 180) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(70px + (120 - 70) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(6) {
+    	top: calc(230px + (390 - 230) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(250px + (420 - 250) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(6) {
+    	top: calc(60px + (100 - 60) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(190px + (340 - 190) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(6) {
+    	top: calc(140px + (240 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(70px + (120 - 70) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(6) {
+    	top: calc(90px + (255 - 90) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(95px + (260 - 95) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(6) {
+    	top: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(40px + (130 - 40) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(6) {
+    	top: calc(40px + (130 - 40) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(20px + (90 - 20) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(6) {
+    	top: calc(100px + (270 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(90px + (245 - 90) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(6) {
+    	top: calc(65px + (160 - 65) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(60px + (180 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(6) {
+    	top: calc(110px + (280 - 110) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(140px + (390 - 140) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(6) {
+    	top: calc(100px + (260 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(75px + (170 - 75) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(6) {
+    	top: calc(100px + (250 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(40px + (100 - 40) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(6) {
+    	top: calc(120px + (330 - 120) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(130px + (360 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(6) {
+    	top: calc(25px + (80 - 25) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(90px + (280 - 90) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(6) {
+    	top: calc(70px + (205 - 70) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(30px + (100 - 30) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 07 */
+.themeVehicleHotspotClickableItem01:nth-child(7) {
+    top: 200px;
+    right: 340px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(7) {
+    top: 235px;
+    right: 210px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(7) {
+    top: 250px;
+    right: 80px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(7) {
+    top: 280px;
+    right: 460px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(7) {
+    top: 270px;
+    right: 185px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(7) {
+    top: 290px;
+    right: 500px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(7) {
+    top: 335px;
+    right: 240px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(7) {
+    top: 310px;
+    right: 350px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(7) {
+    top: 370px;
+    right: 480px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(7) {
+    top: 240px;
+    right: 200px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(7) {
+    top: 310px;
+    right: 200px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(7) {
+    	top: calc(110px + (200 - 110) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(210px + (340 - 210) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(7) {
+    	top: calc(140px + (235 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(125px + (210 - 125) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(7) {
+    	top: calc(150px + (250 - 150) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(40px + (80 - 40) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(7) {
+    	top: calc(160px + (280 - 160) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(275px + (460 - 275) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(7) {
+    	top: calc(165px + (270 - 165) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(105px + (185 - 105) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(7) {
+    	top: calc(160px + (290 - 160) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(300px + (500 - 300) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(7) {
+    	top: calc(190px + (335 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(140px + (240 - 140) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(7) {
+    	top: calc(180px + (310 - 180) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(205px + (350 - 205) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(7) {
+    	top: calc(220px + (370 - 220) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(290px + (480 - 290) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(7) {
+    	top: calc(145px + (240 - 145) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(120px + (200 - 120) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(7) {
+    	top: calc(190px + (310 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	right: calc(120px + (200 - 120) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(7) {
+    	top: calc(55px + (190 - 55) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(100px + (290 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(7) {
+    	top: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(70px + (180 - 70) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(7) {
+    	top: calc(80px + (215 - 80) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(10px + (65 - 10) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(7) {
+    	top: calc(90px + (240 - 90) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(150px + (390 - 150) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(7) {
+    	top: calc(95px + (230 - 95) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(50px + (160 - 50) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(7) {
+    	top: calc(80px + (240 - 80) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(160px + (440 - 160) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(7) {
+    	top: calc(130px + (280 - 130) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(70px + (205 - 70) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(7) {
+    	top: calc(100px + (260 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(100px + (300 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(7) {
+    	top: calc(125px + (320 - 125) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(160px + (420 - 160) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(7) {
+    	top: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(60px + (180 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(7) {
+    	top: calc(100px + (270 - 100) * ((100vw - 320px) / (767 - 320)));
+    	right: calc(60px + (175 - 60) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 08 */
+.themeVehicleHotspotClickableItem01:nth-child(8) {
+    top: 330px;
+    left: 340px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(8) {
+    top: 315px;
+    left: 570px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(8) {
+    top: 360px;
+    left: 670px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(8) {
+    top: 210px;
+    left: 350px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(8) {
+    top: 270px;
+    left: 570px;
+}
+
+.themeVehicleHotspotClickableItemChrysler:nth-child(8) {
+    top: 250px;
+    left: 190px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(8) {
+    top: 240px;
+    left: 560px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(8) {
+    top: 300px;
+    left: 420px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(8) {
+    top: 370px;
+    left: 290px;
+}
+
+.themeVehicleHotspotClickableItemWagon:nth-child(8) {
+    top: 320px;
+    left: 590px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(8) {
+    top: 320px;
+    left: 590px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(8) {
+    	top: calc(180px + (330 - 180) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(200px + (340 - 200) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(8) {
+    	top: calc(190px + (315 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(330px + (570 - 330) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(8) {
+    	top: calc(210px + (360 - 210) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(400px + (670 - 400) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(8) {
+    	top: calc(120px + (210 - 120) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(210px + (350 - 210) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(8) {
+    	top: calc(165px + (270 - 165) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(350px + (570 - 350) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(8) {
+    	top: calc(140px + (250 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(115px + (190 - 115) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(8) {
+    	top: calc(140px + (240 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(335px + (560 - 335) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(8) {
+    	top: calc(175px + (300 - 175) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(250px + (420 - 250) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(8) {
+    	top: calc(225px + (370 - 225) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(160px + (290 - 160) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(8) {
+    	top: calc(190px + (320 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(350px + (590 - 350) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(8) {
+    	top: calc(190px + (320 - 190) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(330px + (590 - 330) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(8) {
+    	top: calc(100px + (270 - 100) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(100px + (300 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(8) {
+    	top: calc(105px + (270 - 105) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(180px + (480 - 180) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(8) {
+    	top: calc(115px + (310 - 115) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(220px + (570 - 220) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(8) {
+    	top: calc(60px + (180 - 60) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(110px + (310 - 110) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(8) {
+    	top: calc(88px + (240 - 88) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(180px + (500 - 180) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemChrysler:nth-child(8) {
+    	top: calc(55px + (225 - 55) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(65px + (160 - 65) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(8) {
+    	top: calc(65px + (200 - 65) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(190px + (480 - 190) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(8) {
+    	top: calc(105px + (250 - 105) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(130px + (360 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(8) {
+    	top: calc(130px + (320 - 130) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(70px + (250 - 70) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemWagon:nth-child(8) {
+    	top: calc(100px + (280 - 100) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(190px + (500 - 190) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(8) {
+    	top: calc(100px + (280 - 100) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(165px + (500 - 165) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 09 */
+.themeVehicleHotspotClickableItem01:nth-child(9) {
+    top: 220px;
+    left: 160px;
+}
+
+.themeVehicleHotspotClickableItem02:nth-child(9) {
+    top: 305px;
+    left: 410px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(9) {
+    top: 320px;
+    left: 510px;
+}
+
+.themeVehicleHotspotClickableItem04:nth-child(9) {
+    top: 230px;
+    left: 150px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(9) {
+    top: 280px;
+    left: 525px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(9) {
+    top: 340px;
+    left: 490px;
+}
+
+.themeVehicleHotspotClickableItemDodge02:nth-child(9) {
+    top: 320px;
+    left: 260px;
+}
+
+.themeVehicleHotspotClickableItemCherokee:nth-child(9) {
+    top: 370px;
+    left: 190px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(9) {
+    top: 370px;
+    left: 470px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem01:nth-child(9) {
+    	top: calc(120px + (220 - 120) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(95px + (160 - 95) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(9) {
+    	top: calc(175px + (305 - 175) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(250px + (410 - 250) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(9) {
+    	top: calc(195px + (320 - 195) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(300px + (510 - 300) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(9) {
+    	top: calc(140px + (230 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(85px + (150 - 85) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(9) {
+    	top: calc(170px + (280 - 170) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(305px + (525 - 305) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(9) {
+    	top: calc(210px + (340 - 210) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(290px + (490 - 290) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(9) {
+    	top: calc(180px + (320 - 180) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(160px + (260 - 160) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(9) {
+    	top: calc(215px + (370 - 215) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(100px + (190 - 100) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(9) {
+    	top: calc(210px + (370 - 210) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(270px + (470 - 270) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem01:nth-child(9) {
+    	top: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(45px + (140 - 45) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem02:nth-child(9) {
+    	top: calc(95px + (265 - 95) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(130px + (355 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(9) {
+    	top: calc(110px + (280 - 110) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(155px + (420 - 155) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem04:nth-child(9) {
+    	top: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(35px + (130 - 35) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(9) {
+    	top: calc(85px + (240 - 85) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(150px + (440 - 150) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(9) {
+    	top: calc(110px + (300 - 110) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(150px + (420 - 150) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge02:nth-child(9) {
+    	top: calc(100px + (265 - 100) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(80px + (220 - 80) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemCherokee:nth-child(9) {
+    	top: calc(110px + (310 - 110) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(45px + (160 - 45) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(9) {
+    	top: calc(115px + (310 - 115) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(140px + (400 - 140) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 10 */
+.themeVehicleHotspotClickableItem02:nth-child(10) {
+    bottom: 40px;
+    left: 410px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(10) {
+    bottom: 200px;
+    left: 540px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(10) {
+    bottom: 135px;
+    left: 440px;
+}
+
+.themeVehicleHotspotClickableItemDodge01:nth-child(10) {
+    bottom: 100px;
+    left: 190px;
+}
+
+.themeVehicleHotspotClickableItemRam:nth-child(10) {
+    bottom: 250px;
+    left: 355px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem02:nth-child(10) {
+    	bottom: calc(16px + (40 - 16) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(240px + (410 - 240) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(10) {
+    	bottom: calc(115px + (200 - 115) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(330px + (540 - 330) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(10) {
+    	bottom: calc(70px + (135 - 70) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(260px + (440 - 260) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(10) {
+    	bottom: calc(50px + (100 - 50) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(130px + (190 - 130) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(10) {
+    	bottom: calc(140px + (250 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(210px + (355 - 210) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem02:nth-child(10) {
+    	bottom: calc(2px + (30 - 2) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(130px + (350 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(10) {
+    	bottom: calc(60px + (170 - 60) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(170px + (460 - 170) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(10) {
+    	bottom: calc(20px + (105 - 20) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(140px + (385 - 140) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemDodge01:nth-child(10) {
+    	bottom: calc(20px + (80 - 20) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(70px + (170 - 70) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItemRam:nth-child(10) {
+    	bottom: calc(70px + (210 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(100px + (310 - 100) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 11 */
+.themeVehicleHotspotClickableItem02:nth-child(11) {
+    bottom: 140px;
+    left: 110px;
+}
+
+.themeVehicleHotspotClickableItem03:nth-child(11) {
+    bottom: 240px;
+    left: 420px;
+}
+
+.themeVehicleHotspotClickableItem05:nth-child(11) {
+    bottom: 240px;
+    left: 420px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem02:nth-child(11) {
+    	bottom: calc(80px + (140 - 80) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(70px + (110 - 70) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(11) {
+    	bottom: calc(140px + (240 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(250px + (420 - 250) * ((100vw - 768px) / (1250 - 768)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(11) {
+    	bottom: calc(140px + (240 - 140) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(250px + (420 - 250) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem02:nth-child(11) {
+    	bottom: calc(40px + (120 - 40) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(30px + (100 - 30) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem03:nth-child(11) {
+    	bottom: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(130px + (360 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+    .themeVehicleHotspotClickableItem05:nth-child(11) {
+    	bottom: calc(70px + (200 - 70) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(130px + (360 - 130) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+/* clickable vpage 12 */
+.themeVehicleHotspotClickableItem03:nth-child(12) {
+    bottom: 125px;
+    left: 140px;
+}
+
+@media screen and (max-width: 1250px) {
+    .themeVehicleHotspotClickableItem03:nth-child(12) {
+    	bottom: calc(70px + (125 - 70) * ((100vw - 768px) / (1250 - 768)));
+    	left: calc(80px + (140 - 80) * ((100vw - 768px) / (1250 - 768)));
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .themeVehicleHotspotClickableItem03:nth-child(12) {
+    	bottom: calc(30px + (100 - 30) * ((100vw - 320px) / (767 - 320)));
+    	left: calc(45px + (125 - 45) * ((100vw - 320px) / (767 - 320)));
+    }
+}
+
+.themeVehicleHotspotListCol07 {
+	flex: 0 0 70%;
+    max-width: 70%;
+}
+
+.themeVehicleHotspotListCol03 {
+	flex: 0 0 30%;
+    max-width: 30%;
+}
+
+@media screen and (max-width: 767px) {
+	.themeVehicleHotspotListCol07 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .themeVehicleHotspotListCol03 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    } 
+}
+
+.themeVehicleHotspotProdContent {
+	padding: 20px 20px;
+    text-align: center;
+}
+
+.themeVehicleHotspotProdContent h3 {
+	color: #fff;
+}
+
+.themeVehicleHotspotProdContent p {
+	color: #fff;
+    font-size: 12px;
+}
+
+.themeVehicleHotspotProdButton {
+	margin-top: 20px;
+}
+
+.themeVehicleHotspotProdButton a {
+    color: #000 !important;
+    background-color: var(--secondaryColor);
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--secondaryColor);
+    display: inline-block;
+    max-width: 150px;
+    width: 100%;
+    padding: 5px 10px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+.themeVehicleHotspotProdButton a:hover,
+.themeVehicleHotspotProdButton a:focus {
+	color: #fff;
+    opacity: .8;
+}
+
+.themeVehicleHotspotProdNum {
+	width: 20px;
+    height: 20px;
+    border: 1px solid #fff;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 15px;
+    font-size: 10px;
+}
+
+.themeVehicleHotspotProdContent img {
+	width: 150px;
+    object-fit: contain;
+}
+/* end of dynamic content layout */
+
+
+/* Hero Banner */
+.themeBanner {
+	position: relative;
+}
+.themeBanner .container-wrap {
+	padding: 0 !important;
+}
+.themeBannerImage {
+	position: relative;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center right;
+    height: 800px;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerImage {
+    	height: 500px;
+    }
+}
+.themeBannerItemCyber .themeBannerImage {
+	background-image: url(https://cdn.revolutionparts.io/223b3e40451187171b9a7229149b1553/design/cyber/bmsm_hp_nissan_bkg.webp);
+    height: 800px;
+    background-position: bottom center;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerItemCyber .themeBannerImage {
+    	height: 500px;
+        background-image: url(https://cdn.revolutionparts.io/223b3e40451187171b9a7229149b1553/design/cyber/bmsm_hp_nissan_mobile_bkg.webp);
+    }
+}
+.themeBannerItemBlowout .themeBannerImage {
+	background-image: url(https://cdn.revolutionparts.io/223b3e40451187171b9a7229149b1553/design/cyber/blowout/t1_hp_1900_800_nissan_blowout.webp);
+    height: 800px;
+    background-position: bottom center;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerItemBlowout .themeBannerImage {
+    	height: 500px;
+        background-image: url(https://cdn.revolutionparts.io/223b3e40451187171b9a7229149b1553/design/cyber/blowout/t1_t3_mobile_767_500_nissan_blowout.webp);
+    }
+}
+.themeBannerImage::before {
+	content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    z-index: 1;
+    /*background: rgb(0,0,0);
+	background: linear-gradient(180deg, rgba(0,0,0,0.896796218487395) 5%, rgba(0,0,0,0) 80%);*/
+}
+/*@media screen and (max-width: 767px) {
+    .themeBannerImage::before {
+    	opacity: 0.75;
+    }
+}*/
+.themeBannerImage img {
+	width: 100%;
+    height: 800px;
+    object-fit: cover;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerImage img {
+    	height: 500px;
+    }
+}
+/*@media screen and (max-width: 450px) {
+    .themeBannerImage img {
+    	height: 500px;
+    }
+}*/
+.themeBannerList {
+	list-style: none;
+    margin-bottom: 0;
+}
+.themeBannerContentBox {
+	max-width: 640px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, .25);
+    padding: 30px;
+}
+.themeBannerContent {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1250px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 2;
+}
+.themeBannerContent a {
+	color: #fff;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerContent {
+    	padding-left: 70px;
+        padding-right: 70px;
+        align-items: center;
+    }
+}
+.themeBannerContent .h1 {
+	color: #fff;
+    font-family: var(--themeFontLight);
+    font-size: 2.5rem;
+    line-height: normal;
+    margin-bottom: 30px;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerContent .h1 {
+    	font-size: 1.5rem;
+        text-align: center;
+    }
+}
+.themeBannerContent .h1 .themeBannerTermWrap a {
+	font-size: 15px;
+}
+.themeBannerContent .h1 .themeBannerTermWrap .themeBannerTermBox {
+    top: 110px;
+}
+.themeBannerContent p {
+    position: relative;
+	color: #fff;
+    margin-bottom: 40px;
+    font-size: 22px;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerContent p {
+    	text-align: center;
+    }
+}
+@media screen and (max-width: 616px) {
+    .themeBannerContent p {
+    	font-size: 14px;
+    }
+}
+@media screen and (max-width: 380px) {
+    .themeBannerContent p {
+    	font-size: 12px;
+    }
+}
+.themeBannerButton p {
+	display: inline-block;
+    font-size: 20px;
+    padding: 10px 0;
+    border: 1px solid var(--primaryColor);
+    background-color: var(--primaryColor);
+    max-width: 150px;
+    text-align: center;
+    font-weight: 300;
+    text-transform: uppercase;
+    width: 100%;
+    color: #fff;
+    font-family: var(--themeFontRegular);
+    transition: all .3s ease-in-out;
+    margin-bottom: 0;
+}
+@media screen and (max-width: 767px) {
+    .themeBannerButton {
+    	text-align: center;
+    }
+    .themeBannerButton p {
+    	font-size: 16px;
+        padding: 8px 10px;
+        max-width: 200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .promotional-banner-wrap {
+    	position: static;
+    }
+}
+.themeBannerButton p:hover,
+.themeBannerButton p:focus {
+	background-color: var(--primaryColor);
+	border: 1px solid var(--primaryColor);
+    text-decoration: none;
+    color: #fff;
+}
+.v-pc {
+	display: block !important;
+}
+@media screen and (max-width: 767px) {
+	.v-pc {
+        display: none !important;
+    }
+}
+.v-sp {
+	display: none !important;
+}
+@media screen and (max-width: 767px) {
+	.v-sp {
+        display: block !important;
+    }
+}
